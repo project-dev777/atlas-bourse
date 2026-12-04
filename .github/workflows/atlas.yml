@@ -49,6 +49,7 @@ jobs:
           python cloud_run.py "$MODE"
 
       - name: Publier le site
+        if: hashFiles('site/index.html') != ''
         run: |
           cd site
           git config user.name "atlas-bot"
