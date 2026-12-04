@@ -52,10 +52,10 @@ jobs:
         if: hashFiles('site/index.html') != ''
         run: |
           cd site
+          if [ ! -e .git ]; then git init -q -b gh-pages && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; fi
           git config user.name "atlas-bot"
           git config user.email "atlas-bot@users.noreply.github.com"
-          if [ ! -d .git ] && [ ! -f .git ]; then git init -b gh-pages && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; fi
-          git checkout -B gh-pages
+          git checkout -q -B gh-pages
           git add -A
           git diff --cached --quiet || git commit -m "ATLAS $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -f origin HEAD:gh-pages
