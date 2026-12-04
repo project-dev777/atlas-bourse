@@ -201,6 +201,12 @@ def indices_signal():
     try:
         d = yf.download(list(levier.MARKETS.values()), period="3y", progress=False, auto_adjust=True)["Close"]
         d.index = d.index.tz_localize(None) if d.index.tz is not None else d.index
+        # séance en cours ignorée tant qu'elle n'est pas clôturée (le signal se lit à la clôture)
+        now = pd.Timestamp.now(tz="UTC")
+        close_utc = {"^SP500TR": (21, 15), "^NDX": (21, 15), "^GDAXI": (16, 40)}
+        for tk, (hh, mm) in close_utc.items():
+            if tk in d and len(d[tk].dropna()) and d[tk].dropna().index[-1].date() == now.date() and (now.hour, now.minute) < (hh, mm):
+                d.loc[d[tk].dropna().index[-1], tk] = np.nan
         return levier.current_state(d)
     except Exception as e:
         print(f"signal indices indisponible ({e})")
