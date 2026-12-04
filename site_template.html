@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ATLAS">
+<title>ATLAS Bourse</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1b1b1a;--mute:#6b6a66;--line:#e4e2dc;--acc:#2f5d50;--pos:#1f7a4d;--neg:#b23b2e;--warn:#a86a12;--hot:#c2410c;--chip:#efeee9}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--card:#1e1e1c;--ink:#ecebe6;--mute:#9b9a94;--line:#2f2f2c;--acc:#7fb8a4;--pos:#5fbf8a;--neg:#e2766a;--warn:#e0a84f;--hot:#f08a4b;--chip:#2a2a27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:980px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) 16px 40px}
+h1{font-size:24px;margin:4px 0 2px;letter-spacing:-.01em}
+h2{font-size:18px;margin:28px 0 10px}
+.sub{color:var(--mute);font-size:13px}
+.ctx{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:14px}
+.ctx b{display:block;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card.hot{border-color:var(--hot);box-shadow:0 0 0 1px var(--hot) inset}
+.card h3{margin:0;font-size:16px;display:flex;justify-content:space-between;gap:8px}
+.card .px{font-variant-numeric:tabular-nums;color:var(--mute);font-weight:500}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--chip);margin:6px 6px 0 0}
+.tag.hot{background:var(--hot);color:#fff}.tag.near{color:var(--warn)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin-top:8px;font-size:13px}
+.kv span:nth-child(odd){color:var(--mute)}
+.kv span{font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:12px;color:var(--mute);font-weight:600;position:sticky;top:0;background:var(--card)}
+td.l,th.l{text-align:left}
+tr:last-child td{border-bottom:0}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.empty{color:var(--mute);font-size:14px}
+footer{margin-top:30px;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+  <h1>ATLAS</h1>
+  <div class="sub" id="date"></div>
+  <div class="ctx" id="ctx" hidden><b id="ctx-t"></b><span id="ctx-x"></span></div>
+
+  <h2 id="h-sup">🎯 Sur un support maintenant</h2>
+  <div class="grid" id="sup-au"></div>
+  <h2>À surveiller (support à moins de 6 %)</h2>
+  <div class="grid" id="sup-proche"></div>
+  <p class="note" id="test"></p>
+
+  <h2>Classement des actions</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th class="l">Action</th><th>Cours</th><th>Score</th><th class="l">Lecture IA</th><th>Sous la juste valeur</th><th>PEA</th></tr></thead>
+    <tbody id="cl"></tbody>
+  </table></div>
+  <p class="note">Score du modèle (0 à 10) ajusté par la lecture de l'actualité par l'IA. Juste valeur : moyenne prudente du consensus, du PER sectoriel et d'un DCF.</p>
+
+  <footer>Cours Yahoo Finance convertis en euros, contrôlés avec Trade Republic, la BCE et la FRED lors des mises à jour complètes. Analyse statistique, pas un conseil en investissement : un support peut toujours casser.</footer>
+</main>
+<script>
+const D = /*__DATA__*/null;
+const fr = (v, d = 2) => v == null || !isFinite(v) ? '—' : v.toLocaleString('fr-FR', {minimumFractionDigits: d, maximumFractionDigits: d});
+const eur = (v) => v == null ? '—' : fr(v) + ' €';
+const pct = (v, d = 1) => v == null || !isFinite(v) ? '—' : (v > 0 ? '+' : '') + fr(v, d) + ' %';
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+if (D) {
+  document.getElementById('date').textContent = 'Analyse du ' + new Date(D.asof).toLocaleDateString('fr-FR', {day: 'numeric', month: 'long', year: 'numeric'}) + ' · mise à jour ' + D.date;
+  if (D.contexte && D.contexte.titre) {
+    document.getElementById('ctx').hidden = false;
+    document.getElementById('ctx-t').textContent = D.contexte.titre;
+    document.getElementById('ctx-x').textContent = D.contexte.texte || '';
+  }
+  const card = (s) => {
+    const c = el('div', 'card' + (s.tres_interessante ? ' hot' : ''));
+    const h = el('h3'); h.append(el('span', null, s.action), el('span', 'px', eur(s.cours))); c.append(h);
+    if (s.tres_interessante) c.append(el('span', 'tag hot', '🔥 Très intéressante'));
+    else c.append(el('span', 'tag' + (s.statut === 'proche' ? ' near' : ''), s.statut === 'au support' ? 'Au support' : 'Proche'));
+    if (s.lecture_ia) c.append(el('span', 'tag', 'IA : ' + s.lecture_ia));
+    const kv = el('div', 'kv');
+    const add = (k, v, cls) => { kv.append(el('span', null, k), el('span', cls, v)); };
+    add('Support', s.support ? eur(s.support) + ' (' + s.support_touches + ' touches, ' + pct(s.distance_support_pct) + ')' : '—');
+    add('Résistance', s.resistance ? eur(s.resistance) + ' (' + pct(s.potentiel_resistance_pct) + ')' : '—');
+    if (s.hist_rdt_3m_pct != null) add('Après un achat au support', pct(s.hist_rdt_3m_pct) + ' en 3 mois · ' + fr(s.hist_gagnants_3m_pct, 0) + ' % gagnants', s.hist_rdt_3m_pct >= 0 ? 'pos' : 'neg');
+    if (s.hist_avantage_3m_pct != null) add('Un jour quelconque', pct(s.hist_rdt_3m_pct - s.hist_avantage_3m_pct) + ' en 3 mois (avantage ' + pct(s.hist_avantage_3m_pct) + ')', s.hist_avantage_3m_pct >= 0 ? 'pos' : 'neg');
+    if (s.score_atlas != null) add('Score ATLAS', fr(s.score_atlas, 1));
+    c.append(kv);
+    return c;
+  };
+  const au = D.supports.filter((s) => s.statut === 'au support');
+  const pr = D.supports.filter((s) => s.statut === 'proche');
+  const fill = (id, rows) => { const g = document.getElementById(id); g.replaceChildren(...(rows.length ? rows.map(card) : [el('p', 'empty', 'Aucune pour le moment.')])); };
+  fill('sup-au', au); fill('sup-proche', pr);
+  const t = D.test;
+  if (t && t.n) document.getElementById('test').textContent =
+    `Test sur l'historique (${t.n.toLocaleString('fr-FR')} achats au support depuis 2006, frais compris) : ${pct(t.moyen * 100)} en 3 mois en moyenne, contre ${pct(t.base * 100)} pour un achat un jour quelconque. Avantage ${pct(t.avantage * 100)}, ${fr(t.gagnants * 100, 0)} % de gagnants ; ${fr(t.casse * 100, 0)} % des supports cassent dans les 3 mois. Avantage réel mais modeste et variable selon les années.`;
+  const tb = document.getElementById('cl');
+  tb.replaceChildren(...D.classement.map((r, i) => {
+    const tr = el('tr');
+    tr.append(el('td', null, String(i + 1)), el('td', 'l', r.action), el('td', null, eur(r.prix)), el('td', null, fr(r.score, 1)),
+      el('td', 'l', r.ia_lecture || '—'), el('td', r.ecart_jv_pct > 0 ? 'pos' : r.ecart_jv_pct < 0 ? 'neg' : null, pct(r.ecart_jv_pct, 0)),
+      el('td', null, r.pea_eligible === true || r.pea_eligible === 'oui' ? 'oui' : 'non'));
+    return tr;
+  }));
+}
+</script>
+</body>
+</html>

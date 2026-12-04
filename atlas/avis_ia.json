@@ -1,0 +1,546 @@
+{
+ "_note": "Lecture qualitative rédigée par Claude (IA) à partir de l'actualité publique. Elle complète le modèle quantitatif sans le remplacer, n'a pas été validée sur l'historique (impossible sans regard vers le futur) et n'est pas un conseil personnalisé. Chaque lecture est enregistrée dans data/journal_avis_ia.csv pour mesurer sa justesse dans le temps. Échelle : renforce / confirme / nuance / affaiblit = effet de l'actualité sur la vue du modèle.",
+ "_date": "2026-11-30",
+ "_contexte": {
+  "titre": "Rebond après la correction, la France sous surveillance",
+  "texte": "Semaine du 23 au 27 novembre : fort rebond (S&P 500 +5,6 %, Nasdaq +6,7 %, CAC 40 +2,9 %) après la réintégration de Jensen Huang à la tête de Nvidia le 22 novembre (communiqué officiel). Le rebond reste fragile : rechute du Nasdaq-100 mardi, Nvidia a reperdu près de 10 % de son pic de lundi, et sur le mois de novembre le S&P 500 perd environ 3,7 % et le Nasdaq environ 5 %. Le 27 novembre, S&P a confirmé la note A+ de la France mais abaissé sa perspective à « négative » (déficit attendu à 5,3 % du PIB en 2027) : les trois grandes agences ont désormais une perspective négative.",
+  "lecture": "Le marché est passé de la panique au soulagement en une semaine, sans que les questions de fond (rentabilité des dépenses dans l'IA, enquête de la SEC sur Nvidia) soient tranchées. Les valeurs françaises les plus exposées au risque souverain, les banques en tête, peuvent en souffrir lors du prochain examen de la note. Le modèle quantitatif ne voit ni la gouvernance ni la note de la France, d'où cette lecture.",
+  "sources": [
+   "https://www.babypips.com/analysis/premium-weekly-recap-2026-11-23-27-nvidia-relief-pce-thanksgiving",
+   "https://ceoeconomy.com/article/sp500-best-week-since-april-2025-november-still-down",
+   "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html",
+   "https://www.europe1.fr/economie/lagence-de-notation-sp-maintient-la-note-de-la-france-a-mais-abaisse-la-perspective-a-negative-1246600"
+  ]
+ },
+ "NVDA": {
+  "actualite": "Jensen Huang, qui avait démissionné le 12 novembre, a été réintégré comme PDG le 22 novembre (communiqué déposé à la SEC) ; le gouvernement américain dit ne pas voir de risque pour la sécurité nationale. Le titre a bondi d'environ 31 % le 23 novembre puis reperdu près de 10 %, soit environ +20 % sur la semaine. L'enquête civile de la SEC (informations données aux investisseurs, comptabilité selon Reuters et le WSJ) reste ouverte ; Jensen Huang est attendu devant le Congrès cette semaine sur les liens avec la Chine. Résultats du 17 novembre très solides (115,8 Md$, +103 %).",
+  "pour": [
+   "Croissance et marges toujours exceptionnelles, prévision en hausse",
+   "Valorisation fortement comprimée après −40 % depuis les plus hauts"
+  ],
+  "contre": [
+   "L'enquête de la SEC reste ouverte : si les comptes devaient être corrigés, les estimations (base de la juste valeur) seraient revues",
+   "Auditions au Congrès sur la Chine et restrictions à l'export",
+   "Volatilité extrême : −14 % puis +31 % en deux séances"
+  ],
+  "catalyseurs": [
+   "Audition de Jensen Huang au Congrès (semaine du 30 novembre)",
+   "Suites de l'enquête de la SEC (une enquête n'implique pas de sanction)",
+   "Résultats de fin février 2027"
+  ],
+  "donnees": "La croissance de +103 % est réelle (résultats publiés). Le PER prévisionnel très bas vient de la chute du cours et d'estimations élevées : il serait faux si les comptes devaient être corrigés.",
+  "lecture": "nuance",
+  "lecture_txt": "Le retour de Jensen Huang lève le risque de gouvernance le plus immédiat, mais l'enquête de la SEC n'est pas tranchée. Les chiffres d'activité justifient la note du modèle ; le potentiel affiché reste exposé à une éventuelle révision des comptes.",
+  "confiance": "faible",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+   "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
+   "https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china",
+   "https://www.thedailystar.net/news/world/news/nvidias-accounting-focus-us-sec-investigation-sources-say-4329306"
+  ]
+ },
+ "AMD": {
+  "actualite": "Trimestre record publié le 3 novembre : 13,38 Md$ de chiffre d'affaires, data centers 8,55 Md$ (presque doublé) avec le démarrage du MI450. Prévision d'environ 17 Md$ au quatrième trimestre et de plus de 80 % de croissance en 2027 selon Lisa Su. OpenAI, Meta, Microsoft, Anthropic et Oracle utilisent déjà les systèmes Helios. Action −11 % le 13 novembre et −13 % le 20 novembre.",
+  "pour": [
+   "Accélération spectaculaire de la croissance, carnet de clients de premier plan",
+   "Prévision 2027 très supérieure à ce que suppose la juste valeur du modèle"
+  ],
+  "contre": [
+   "Bons de souscription accordés à OpenAI et Meta : jusqu'à 320 millions d'actions, environ 19,6 % de dilution potentielle",
+   "Action très volatile, au cœur de la correction des semi-conducteurs"
+  ],
+  "catalyseurs": [
+   "Montée en volume du MI450",
+   "Résultats de fin janvier / début février 2027"
+  ],
+  "donnees": "Le PER prévisionnel (24) très inférieur au PER actuel (91) s'explique : le bénéfice comptable est réduit par une perte de 1,1 Md$ liée aux bons de souscription, et la croissance attendue est forte.",
+  "lecture": "nuance",
+  "lecture_txt": "L'activité est meilleure que ce que suppose la juste valeur du modèle (sous le cours), mais la dilution potentielle et la volatilité du secteur justifient une partie de la prudence. Lecture plutôt plus favorable que le modèle sur l'activité, plus prudente sur le risque.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://cryptobriefing.com/amd-q3-2026-earnings-record-revenue/",
+   "https://247wallst.com/cards/amd-q3-2026-earnings-amd-01m6hmj4zqap5g5ben7dy2zv78",
+   "https://sec-api.io/insights/amd-q3-2026-earnings-sec-filing-analysis-data-center-revenue-openai-and-meta-warrants-guidance",
+   "https://247wallst.com/investing/2026/11/13/amd-tumbles-11-broadcom-and-intel-slide-6-as-chip-rally-reverses/"
+  ]
+ },
+ "AVGO": {
+  "actualite": "Chute d'environ 10 % le 5 novembre sur les craintes autour des dépenses des data centers, puis −12 % le 20 novembre. En juin, la société avait réitéré (sans le relever) son objectif de 100 Md$ de revenus IA pour l'exercice 2027, ce qui avait déçu. Fin novembre, Morgan Stanley en fait sa valeur préférée dans les semi-conducteurs à la place de Nvidia ; le titre remonte vers 330 $ après être passé sous 280 $.",
+  "pour": [
+   "Puces IA sur mesure pour les grands du cloud et réseau Ethernet : position très forte",
+   "Croissance des revenus et des bénéfices très élevée"
+  ],
+  "contre": [
+   "Attentes du marché très élevées : chaque publication sans relèvement est sanctionnée",
+   "Dépendance à quelques clients et au cycle des dépenses IA"
+  ],
+  "catalyseurs": [
+   "Résultats annuels de mi-décembre 2026 (prévision IA 2027)"
+  ],
+  "donnees": "Les signalements (PER prévisionnel 15,7 contre 38,9 actuel, croissance de +86 % et +215 %) sont cohérents avec la montée en puissance de l'IA ; pas d'erreur apparente.",
+  "lecture": "confirme",
+  "lecture_txt": "L'actualité ne change pas l'image du modèle : activité très solide, valorisation désormais plus raisonnable, mais forte sensibilité au sentiment sur l'IA. La publication de décembre sera décisive.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.trefis.com/stock/avgo/articles/623354/what-just-happened-to-broadcom-stock/2026-11-06",
+   "https://www.thestar.com.my/tech/tech-news/2026/06/04/broadcom-tumbles-as-revenue-miss-clouds-ai-boom-bets",
+   "https://www.kucoin.com/news/flash/us-markets-plunge-nasdaq-falls-5-28-nvidia-drops-14",
+   "https://www.fxleaders.com/news/2026/11/30/morgan-stanley-shifts-its-top-chip-pick-from-nvidia-to-broadcom-as-avgo-stock-tries-to-resume-uptrend/"
+  ]
+ },
+ "TSM": {
+  "actualite": "Chiffre d'affaires d'octobre record (586,9 Md TWD, +59,7 % sur un an). Prévision du quatrième trimestre de 52,3 à 54,3 Md$ avec 65 à 67 % de marge brute ; croissance annuelle 2026 relevée à environ 44 % en dollars. Action −9,5 % le 20 novembre dans la correction du secteur. Le 30 novembre, l'indice de Taïwan gagne 4,1 % (soulagement post-électoral, rééquilibrage MSCI).",
+  "pour": [
+   "Quasi-monopole sur les puces les plus avancées, croissance et marges record",
+   "Visibilité élevée grâce aux commandes IA"
+  ],
+  "contre": [
+   "Risque géopolitique Taïwan-Chine",
+   "Sensibilité au cycle des investissements IA ; poids élevé dans les indices émergents"
+  ],
+  "catalyseurs": [
+   "Chiffre d'affaires de novembre (vers le 10 décembre)",
+   "Résultats annuels mi-janvier 2027 et prévision d'investissements"
+  ],
+  "donnees": "L'objectif des analystes à +84 % du cours est probablement faussé (mélange d'unités entre l'action de Taïwan et l'ADR, ou objectifs antérieurs à la baisse) : il est déjà borné dans la juste valeur.",
+  "lecture": "renforce",
+  "lecture_txt": "Les chiffres publiés confirment la qualité qui place TSMC en tête du modèle. La baisse récente vient du secteur, pas de l'entreprise.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://pr.tsmc.com/english/news/3349",
+   "https://www.mitrade.com/insights/news/live-news/article-8-2244032-20261110",
+   "https://fourweekmba.com/ai-tsmcs-october-sales-jump-59-7-to-a-2026-high-of-nt586-9b/",
+   "https://www.everhint.com/stock-market-news-november-30-2026-morning-update-last-12-hours-pacific-time/"
+  ]
+ },
+ "ASML.AS": {
+  "actualite": "Troisième trimestre publié le 14 octobre : 11,7 Md€ de ventes, 57,5 % de marge brute ; prévision annuelle resserrée vers le haut (44 à 45 Md€). La société prévoit que sa capacité 2027 et 2028 ne couvrira pas toute la demande et étudie une hausse au-delà de +30 % en 2028 ; des clients veulent commander pour 2029-2030.",
+  "pour": [
+   "Monopole de la lithographie EUV, demande supérieure à l'offre jusqu'en 2028",
+   "Visibilité exceptionnelle"
+  ],
+  "contre": [
+   "Restrictions d'exportation vers la Chine",
+   "Valorisation dépendante du cycle IA"
+  ],
+  "catalyseurs": [
+   "Résultats annuels fin janvier 2027 et commandes du quatrième trimestre"
+  ],
+  "donnees": "L'objectif des analystes à +79 % reflète des objectifs fixés avant la baisse ; il est borné dans la juste valeur.",
+  "lecture": "renforce",
+  "lecture_txt": "Des perspectives de demande rarement aussi fortes, cohérentes avec la note élevée du modèle ; la baisse du cours vient du secteur.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm",
+   "https://www.webull.com/news/15745299311371264"
+  ]
+ },
+ "MSFT": {
+  "actualite": "Croissance d'Azure d'environ 48 % ; investissements trimestriels de 45,2 Md$ (+30 %). L'action est restée stable après la publication, mieux accueillie qu'Alphabet.",
+  "pour": [
+   "Croissance du cloud qui accélère",
+   "Base de clients entreprises et logiciels difficiles à remplacer"
+  ],
+  "contre": [
+   "Investissements IA massifs qui écrasent le free cash-flow",
+   "Dépendance au partenariat avec OpenAI"
+  ],
+  "catalyseurs": [
+   "Résultats de fin janvier 2027"
+  ],
+  "donnees": "Le free cash-flow très faible est réel : il vient des investissements IA, pas d'une erreur de données.",
+  "lecture": "confirme",
+  "lecture_txt": "L'actualité confirme la vue du modèle : qualité très élevée, rendement attendu proche du marché à cause du poids des investissements.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.fierce-network.com/cloud/alphabet-vs-microsoft-earnings-why-investors-see-their-ai-spending-differently",
+   "https://www.ciodive.com/news/Microsoft-Google-booming-AI/873258/"
+  ]
+ },
+ "GOOGL": {
+  "actualite": "Google Cloud a plus que doublé (environ 30,7 Md$ selon une source, chiffre à confirmer) ; investissements trimestriels de 51,4 Md$, 195 à 205 Md$ prévus en 2026 et une forte hausse en 2027. La croissance de la recherche ralentit à 12 % et le free cash-flow devient négatif : action −10 % après la publication.",
+  "pour": [
+   "Cloud en très forte croissance, puces maison (TPU)",
+   "Valorisation modérée par rapport aux autres géants"
+  ],
+  "contre": [
+   "Free cash-flow négatif à cause des investissements",
+   "Ralentissement de la recherche face à l'IA générative ; remèdes antitrust"
+  ],
+  "catalyseurs": [
+   "Résultats début février 2027",
+   "Décisions antitrust"
+  ],
+  "donnees": "Free cash-flow faible confirmé (investissements) : la méthode DCF de la juste valeur est donc peu pertinente ici.",
+  "lecture": "nuance",
+  "lecture_txt": "La juste valeur du modèle (+30 % environ) s'appuie surtout sur les objectifs d'analystes ; le free cash-flow négatif et le ralentissement de la recherche invitent à la prudence sur ce potentiel.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.foxbusiness.com/technology/alphabet-microsoft-earnings-reveal-surging-ai-demand-spending-soars",
+   "https://www.fierce-network.com/cloud/alphabet-vs-microsoft-earnings-why-investors-see-their-ai-spending-differently"
+  ]
+ },
+ "SU.PA": {
+  "actualite": "Troisième trimestre record (11,46 Md€, +16,9 % en organique) avec des commandes data centers en hausse à trois chiffres ; objectifs 2026 relevés pour la deuxième fois (croissance organique de 12 à 14 %). Annonce de la plus grosse acquisition de son histoire, financée par 5 à 6 Md€ d'augmentation de capital et 16 à 17 Md€ de dette, finalisation prévue au troisième trimestre 2027.",
+  "pour": [
+   "Exécution excellente, carnet de commandes record",
+   "Moteur data centers et électrification"
+  ],
+  "contre": [
+   "Augmentation de capital à venir : dilution et pression possible sur le cours d'ici là",
+   "Endettement en forte hausse : la note de bilan du modèle va se dégrader"
+  ],
+  "catalyseurs": [
+   "Modalités de l'augmentation de capital",
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Données Yahoo cohérentes ; elles n'intègrent pas encore la dette liée à l'acquisition.",
+  "lecture": "nuance",
+  "lecture_txt": "L'activité est meilleure que ce que reflète le score moyen du modèle, mais l'acquisition crée un risque de dilution et de dette que le modèle ne voit pas encore. Point d'attention : c'est ta plus grosse ligne (28 % du portefeuille).",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.abcbourse.com/marches/schneider-electric-bat-tous-ses-records-et-releve-ses-objectifs_704327",
+   "https://www.connaissancedesenergies.org/afp/schneider-electric-releve-encore-ses-objectifs-le-chiffre-daffaires-bondit-de-179-au-t3-261016"
+  ]
+ },
+ "EL.PA": {
+  "actualite": "Troisième trimestre au-dessus des attentes (7,49 Md€, +7,2 % à taux constants). Les lunettes connectées (Meta) et auditives progressent de 20 %, contre près de 100 % au trimestre précédent ; nouveaux lancements prévus pour les fêtes.",
+  "pour": [
+   "Croissance régulière, leader mondial intégré",
+   "Relais de croissance dans les lunettes connectées et la myopie"
+  ],
+  "contre": [
+   "Valorisation élevée (PER supérieur à 30)",
+   "Ralentissement de la croissance des lunettes Meta"
+  ],
+  "catalyseurs": [
+   "Ventes de fin d'année des lunettes connectées",
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "nuance",
+  "lecture_txt": "Le modèle classe EssilorLuxottica dernier, surtout pour la valorisation et la tendance du cours ; l'activité publiée est meilleure que ce que ce rang laisse penser. La valorisation reste le vrai frein.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://fashionunited.com/news/business/dtc-and-wearables-propel-essilorluxottica-to-7-49-billion-euros-in-q3/2026102175293",
+   "https://mixed-news.com/en/essilorluxottica-q3-2026-wearables-revenue-up-20-percent/"
+  ]
+ },
+ "MC.PA": {
+  "actualite": "Troisième trimestre à +1 % en organique (18,5 Md€), en ligne avec le consensus, mais la Mode et Maroquinerie recule de 5 %, plus que les −2 à −2,5 % attendus, à cause de la Chine (Asie hors Japon −5 %). Les autres activités progressent.",
+  "pour": [
+   "Marques patrimoniales et pouvoir de prix intacts",
+   "États-Unis, Europe et Japon solides"
+  ],
+  "contre": [
+   "Division phare en recul, reprise chinoise toujours attendue",
+   "Doutes sur un retour à la croissance en 2027"
+  ],
+  "catalyseurs": [
+   "Ventes annuelles fin janvier 2027",
+   "Signes de reprise de la consommation chinoise"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "confirme",
+  "lecture_txt": "L'actualité confirme le score faible du modèle : la Mode et Maroquinerie n'a pas encore touché le fond.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.journalduluxe.fr/fr/business/lvmh-chiffres-de-vente-troisieme-trimestre-2026",
+   "https://fr.euronews.com/2026/10/13/lvmh-les-ventes-decoivent-la-demande-de-luxe-en-chine-ralentit"
+  ]
+ },
+ "FGR.PA": {
+  "actualite": "Chiffre d'affaires du troisième trimestre de 6,6 Md€ (+3,3 %), porté par les Travaux, les Concessions reculant. Perspectives maintenues sous réserve de la fiscalité française : impact potentiel de 110 M€ sur le résultat net si le budget 2027 alourdit les taxes.",
+  "pour": [
+   "Valorisation basse, activité Énergie dynamique",
+   "Carnet de commandes solide"
+  ],
+  "contre": [
+   "Exposition forte à la fiscalité française (surtaxe, taxe sur les infrastructures)",
+   "Concessions en recul"
+  ],
+  "catalyseurs": [
+   "Vote du budget 2027",
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "nuance",
+  "lecture_txt": "La juste valeur élevée du modèle vient d'un PER bas ; une partie de cette décote s'explique par le risque fiscal français, que le modèle ne mesure pas.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.connaissancedesenergies.org/afp/eiffage-chiffre-daffaires-en-hausse-de-33-au-3e-trimestre-porte-par-les-travaux-261112",
+   "https://www.easybourse.com/btp/news/1541563/eiffage-maintient-ses-perspectives.html"
+  ]
+ },
+ "DG.PA": {
+  "actualite": "Chiffre d'affaires du troisième trimestre de 20,36 Md€ (+4,9 %), objectif 2026 confirmé avec environ 6 Md€ de free cash-flow. Trafic des aéroports −0,6 %. La taxe sur les infrastructures de transport prévue au budget pourrait coûter environ 450 M€.",
+  "pour": [
+   "Free cash-flow élevé, actifs de concessions de long terme",
+   "Contrats internationaux"
+  ],
+  "contre": [
+   "Taxe française sur les infrastructures de transport",
+   "Trafic aérien qui marque le pas"
+  ],
+  "catalyseurs": [
+   "Vote du budget 2027",
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "nuance",
+  "lecture_txt": "Comme pour Eiffage, la décote de valorisation vue par le modèle intègre un risque fiscal réel et chiffré.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.abcbourse.com/marches/vinci-publie-des-revenus-en-hausse-au-3e-trimestre-soutenus-par-l-international_704749",
+   "https://bourse.fortuneo.fr/actualites/vinci-carnet-de-commandes-bien-garni-et-bonne-visibilite-5649842"
+  ]
+ },
+ "AI.PA": {
+  "actualite": "Chiffre d'affaires du troisième trimestre de 7,26 Md€, au-dessus des attentes, avec +3 % en comparable ; croissance similaire attendue au quatrième trimestre. Programme de rachat d'actions de 4 Md€ en cours ; la Grande Industrie reste faible.",
+  "pour": [
+   "Contrats de long terme très défensifs",
+   "Rachat d'actions important"
+  ],
+  "contre": [
+   "Croissance faible pour une valorisation élevée (PER supérieur à 30)",
+   "Grande Industrie européenne en difficulté"
+  ],
+  "catalyseurs": [
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Le free cash-flow faible par rapport aux flux d'exploitation vient d'investissements records ; pas d'erreur de données.",
+  "lecture": "confirme",
+  "lecture_txt": "Société de grande qualité mais chère pour sa croissance : l'actualité confirme le rendement attendu modeste du modèle.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.abcbourse.com/marches/air-liquide-publie-un-chiffre-d-affaires-superieur-aux-attentes-au-3e-trimestre_705150",
+   "https://www.easybourse.com/industrie/news/1540501/tierce-pour-air-liquide-croissance-investissements-records-rachat-actions.html"
+  ]
+ },
+ "SAN.PA": {
+  "actualite": "Troisième trimestre solide : 14,4 Md€ de ventes (+14,3 % à taux constants), Dupixent à 5,7 Md€ ; prévisions 2026 relevées (ventes +13 à 15 %, bénéfice par action +15 à 17 %). Arrêt de l'amlitelimab et de l'itepekimab, revers pour la suite après Dupixent. L'action a gagné environ 5,6 % le jour de la publication mais reste en baisse sur l'année. Fin novembre, plusieurs relèvements de recommandations (Barclays à « surpondérer », Citi à « acheter », objectifs à 120 €), selon la presse boursière.",
+  "pour": [
+   "Croissance forte, prévisions relevées",
+   "Valorisation basse (PER prévisionnel inférieur à 10)"
+  ],
+  "contre": [
+   "Dépendance à Dupixent, dont le brevet expire vers 2031",
+   "Pipeline affaibli par les arrêts récents"
+  ],
+  "catalyseurs": [
+   "Résultats annuels fin janvier 2027",
+   "Nouvelles données cliniques"
+  ],
+  "donnees": "Le PER prévisionnel (8,9) bien inférieur au PER actuel (24,5) s'explique par les éléments comptables non récurrents du bénéfice publié ; cohérent avec le bénéfice des activités.",
+  "lecture": "renforce",
+  "lecture_txt": "La publication confirme la valorisation attractive repérée par le modèle ; le vrai risque est l'après-Dupixent, à surveiller.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.zacks.com/stock/news/3019711/sanofi-q3-earnings-sales-beat-2026-view-up-shares-rise",
+   "https://www.marketbeat.com/instant-alerts/transcript-sanofi-q3-earnings-call-highlights-2026-10-30/"
+  ]
+ },
+ "LR.PA": {
+  "actualite": "Ventes des neuf premiers mois de 8,3 Md€ (+19,5 %), objectifs annuels relevés grâce aux data centers et à la transition énergétique ; marge opérationnelle visée de 20,5 à 21 %.",
+  "pour": [
+   "Croissance forte tirée par les data centers",
+   "Marge élevée et acquisitions disciplinées"
+  ],
+  "contre": [
+   "Exposition à la construction",
+   "Sensibilité au sentiment sur les dépenses des data centers"
+  ],
+  "catalyseurs": [
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "renforce",
+  "lecture_txt": "Les relèvements d'objectifs sont meilleurs que ce que suppose le score moyen du modèle.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.connaissancedesenergies.org/afp/legrand-releve-ses-objectifs-annuels-porte-par-les-centres-de-donnees-et-la-transition-energetique-261105"
+  ]
+ },
+ "SAF.PA": {
+  "actualite": "Chiffre d'affaires du troisième trimestre de 9,0 Md€ (+14,7 %), 535 moteurs LEAP livrés ; objectifs 2026 confirmés (plus de 2 100 LEAP). Croissance des pièces de rechange qui ralentit, prudence sur la chaîne d'approvisionnement et le conflit au Moyen-Orient.",
+  "pour": [
+   "Base installée de moteurs qui génère des revenus après-vente pendant des décennies",
+   "Objectifs confirmés"
+  ],
+  "contre": [
+   "Ralentissement des pièces de rechange",
+   "Chaîne d'approvisionnement fragile"
+  ],
+  "catalyseurs": [
+   "Résultats annuels du 9 février 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "confirme",
+  "lecture_txt": "L'actualité confirme une activité solide mais une valorisation déjà élevée, en ligne avec le modèle.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.safran-group.com/fr/espace-presse/safran-publie-son-chiffre-affaires-du-3e-trimestre-2026-2026-10-23",
+   "https://www.ideal-investisseur.fr/en/stock-news/safran-eur9-billion-revenue-in-third-quarter-14-7-spare-parts-growth-slows/27825.html"
+  ]
+ },
+ "AIR.PA": {
+  "actualite": "74 avions livrés en octobre, 621 depuis janvier (+6,2 %) ; objectif d'environ 870 livraisons maintenu, ce qui exige près de 108 livraisons par mois en novembre et décembre. Conflit avec un motoriste depuis février.",
+  "pour": [
+   "Carnet de commandes de près de dix ans",
+   "202 commandes brutes en octobre"
+  ],
+  "contre": [
+   "Objectif annuel de livraisons très concentré en fin d'année",
+   "Dépendance aux fournisseurs de moteurs"
+  ],
+  "catalyseurs": [
+   "Livraisons de décembre (publiées début janvier 2027)",
+   "Résultats annuels de février 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "nuance",
+  "lecture_txt": "Le risque de manquer l'objectif de livraisons est réel et peut peser sur le cours début janvier ; le modèle, qui place Airbus sous le marché, ne le voit pas directement.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.aviation24.be/manufacturers/airbus/airbus-registered-202-orders-and-delivered-74-aircraft-in-october-2026/",
+   "https://www.airdatanews.com/airbus-delivers-74-aircraft-in-october-needs-249-more-to-meet-2026-target/"
+  ]
+ },
+ "HO.PA": {
+  "actualite": "Prises de commandes de 19,1 Md€ sur neuf mois (+15 % en organique), portées par le réarmement européen et la constellation Iris². Le secteur de la défense réagit aux annonces liées à un éventuel plan de paix en Ukraine.",
+  "pour": [
+   "Commandes en forte hausse, positions souveraines",
+   "Budgets de défense européens en hausse durable"
+  ],
+  "contre": [
+   "Volatilité liée aux annonces de paix",
+   "Valorisation déjà élevée"
+  ],
+  "catalyseurs": [
+   "Résultats annuels de début mars 2027",
+   "Évolution des négociations sur l'Ukraine"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "confirme",
+  "lecture_txt": "Tendance de fond favorable, cohérente avec le modèle ; risque de baisse ponctuelle sur des nouvelles de paix.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.thalesgroup.com/fr/actualites-du-groupe/communiques-de-presse/thales-publie-ses-prises-de-commandes-et-son-chiffre-11",
+   "https://bourse.fortuneo.fr/actualites/rearmement-europeen-et-constellation-iris-dopent-les-commandes-de-thales-1078946"
+  ]
+ },
+ "AM.PA": {
+  "actualite": "Au premier semestre : 12 Rafale livrés, carnet de 208 appareils, commandes en baisse (2,9 Md€ contre 8,1 Md€). 16 Rafale à livrer au second semestre pour tenir l'objectif ; premières livraisons aux Émirats fin 2026 ; contrat de 114 Rafale avec l'Inde en discussion, non signé.",
+  "pour": [
+   "Carnet de commandes de plusieurs années",
+   "Contrat indien potentiellement majeur"
+  ],
+  "contre": [
+   "Exécution des cadences de livraison",
+   "Commandes du premier semestre en net recul"
+  ],
+  "catalyseurs": [
+   "Signature éventuelle du contrat indien",
+   "Livraisons annuelles publiées début janvier 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "confirme",
+  "lecture_txt": "Valorisation raisonnable et carnet solide, comme le voit le modèle ; la signature indienne serait un catalyseur fort, le retard de livraisons un risque.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://lessentieldeleco.fr/9152-dassault-mise-gros-sur-linde-et-le-rafale/",
+   "https://www.abcbourse.com/marches/dassault-aviation-les-rafales-propulsent-le-chiffre-d-affaires-de-46-en-2026_700116"
+  ]
+ },
+ "GLE.PA": {
+  "actualite": "Résultat net record au troisième trimestre (1,888 Md€, +24 %), rentabilité des fonds propres tangibles de 13 % ; rachat d'actions de 1,5 Md€ achevé ; distribution du capital excédentaire au-delà de 13 % de ratio CET1. Le 27 novembre, S&P a abaissé la perspective de la note de la France à « négative » (note A+ maintenue).",
+  "pour": [
+   "Redressement de la rentabilité, retours aux actionnaires élevés",
+   "Valorisation encore basse"
+  ],
+  "contre": [
+   "Risque France (budget, écart de taux OAT-Bund)",
+   "Activités taux et change en recul"
+  ],
+  "catalyseurs": [
+   "Résultats annuels de février 2027",
+   "Vote du budget 2027"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "nuance",
+  "lecture_txt": "Les résultats confirment le redressement, mais la perspective négative de S&P sur la France pèse directement sur les banques françaises, très exposées à la dette de l'État : risque d'écartement des taux et de baisse de note au prochain examen.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.abcbourse.com/marches/societe-generale-devoile-un-resultat-net-record-et-superieur-aux-attentes_705125",
+   "https://www.easybourse.com/financieres/news/1538715/pres-20-millions-actions-rachetees-par-societe-generale.html",
+   "https://www.europe1.fr/economie/lagence-de-notation-sp-maintient-la-note-de-la-france-a-mais-abaisse-la-perspective-a-negative-1246600"
+  ]
+ },
+ "RACE.MI": {
+  "actualite": "Troisième trimestre au-dessus des attentes (1,896 Md€, +10 % à taux constants, marge opérationnelle 29,7 %) et prévisions annuelles relevées ; la Luce, première Ferrari électrique, est déjà vendue pour 2027. Livraisons en légère baisse (−1 %).",
+  "pour": [
+   "Pouvoir de prix et rentabilité exceptionnels",
+   "Prévisions relevées"
+  ],
+  "contre": [
+   "Valorisation très élevée (PER supérieur à 30)",
+   "Relèvement des prévisions jugé modeste par une partie du marché"
+  ],
+  "catalyseurs": [
+   "Résultats annuels de février 2027",
+   "Premiers essais de la Luce"
+  ],
+  "donnees": "Pas d'anomalie détectée.",
+  "lecture": "nuance",
+  "lecture_txt": "La qualité est confirmée ; le modèle reste prudent uniquement à cause de la valorisation, ce que l'actualité ne change pas.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.timeslive.co.za/motoring/2026-11-03-ferrari-raises-full-year-outlook-after-stronger-than-expected-q3-results/",
+   "https://www.webull.com/news/15860649241844736"
+  ]
+ },
+ "ARW": {
+  "actualite": "Troisième trimestre record : 10,72 Md$ (+39 %), bénéfice par action de 6,22 $ (+158 %), surtout grâce à la hausse des prix de la mémoire ; prévision du quatrième trimestre de 7,00 à 7,20 $ par action ; flux de trésorerie d'exploitation négatif (−441 M$) à cause des stocks ; PDG par intérim.",
+  "pour": [
+   "Carnet de commandes jusqu'à mi-2027",
+   "PER bas"
+  ],
+  "contre": [
+   "Bénéfices au sommet d'un cycle de prix de la mémoire, par nature temporaires",
+   "Stocks et trésorerie sous tension, direction par intérim"
+  ],
+  "catalyseurs": [
+   "Résultats de début février 2027"
+  ],
+  "donnees": "La croissance du bénéfice de +195 % est réelle mais cyclique : le PER bas surestime l'attrait du titre.",
+  "lecture": "nuance",
+  "lecture_txt": "Le PER bas qui soutient la juste valeur du modèle repose sur des bénéfices de haut de cycle ; prudence sur la durabilité.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.panabee.com/news/arrow-electronics-earnings-q3-2026",
+   "https://zacks.com/stock/news/3025588/arw-q3-earnings-call-highlights-strong-demand-and-ai-growth"
+  ]
+ },
+ "PAEEM.PA": {
+  "actualite": "Les marchés émergents reculent d'environ 2 % en novembre (au 20) avec la baisse de l'IA ; TSMC, Alibaba et Tencent sont les trois premières positions, Taïwan et la Corée pèsent près de la moitié hors Chine.",
+  "pour": [
+   "Diversification géographique, éligible au PEA",
+   "Sensible à un dollar plus faible"
+  ],
+  "contre": [
+   "Concentration croissante sur TSMC et l'IA",
+   "Risque géopolitique Chine-Taïwan"
+  ],
+  "catalyseurs": [
+   "Politique de la Fed et dollar",
+   "Cycle des semi-conducteurs asiatiques"
+  ],
+  "donnees": "ETF : pas de données d'entreprise.",
+  "lecture": "confirme",
+  "lecture_txt": "Rien ne change la vue du modèle ; à savoir, cet ETF est plus exposé à l'IA qu'on ne le pense via TSMC.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://global.morningstar.com/en-gb/etfs/ai-stocks-power-best-emerging-market-etf-returns-since-2016"
+  ]
+ }
+}

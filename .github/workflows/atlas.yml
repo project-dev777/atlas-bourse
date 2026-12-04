@@ -1,0 +1,60 @@
+name: ATLAS
+
+on:
+  schedule:
+    - cron: "*/30 7-20 * * 1-5"    # vérification des supports toutes les 30 min (8 h – 22 h, heure de Paris en hiver)
+    - cron: "45 21 * * 1-5"        # analyse complète après la clôture américaine
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full (analyse complète), check (vérification) ou test (notification d'essai)"
+        default: full
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas
+  cancel-in-progress: false
+
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Récupérer le site et l'état précédents
+        run: |
+          git fetch origin gh-pages --depth=1 && git worktree add site origin/gh-pages || mkdir -p site
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: ATLAS
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          HOLDINGS_JSON: ${{ secrets.HOLDINGS_JSON }}
+          ALARMS_CSV: ${{ secrets.ALARMS_CSV }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "45 21 * * 1-5" ]; then MODE=full; else MODE=check; fi
+          fi
+          python cloud_run.py "$MODE"
+
+      - name: Publier le site
+        run: |
+          cd site
+          git config user.name "atlas-bot"
+          git config user.email "atlas-bot@users.noreply.github.com"
+          if [ ! -d .git ] && [ ! -f .git ]; then git init -b gh-pages && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"; fi
+          git checkout -B gh-pages
+          git add -A
+          git diff --cached --quiet || git commit -m "ATLAS $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f origin HEAD:gh-pages
