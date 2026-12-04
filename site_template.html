@@ -46,6 +46,10 @@ footer{margin-top:30px;font-size:12px;color:var(--mute)}
   <div class="sub" id="date"></div>
   <div class="ctx" id="ctx" hidden><b id="ctx-t"></b><span id="ctx-x"></span></div>
 
+  <h2>📈 Stratégie sur indices</h2>
+  <div class="grid" id="idx"></div>
+  <p class="note">Seule stratégie qui a battu l'achat-conservation sur l'historique : au-dessus de la moyenne 200 jours → ETF ×2 (×1 si la volatilité s'emballe), en dessous → liquidités. Signal à la clôture, exécution à la séance suivante. Risque élevé : pertes maximales historiques de −48 % à −81 %.</p>
+
   <h2 id="h-sup">🎯 Sur un support maintenant</h2>
   <div class="grid" id="sup-au"></div>
   <h2>À surveiller (support à moins de 6 %)</h2>
@@ -90,6 +94,17 @@ if (D) {
     c.append(kv);
     return c;
   };
+  const ig = document.getElementById('idx');
+  ig.replaceChildren(...((D.indices || []).length ? D.indices.map((x) => {
+    const c = el('div', 'card');
+    const h = el('h3'); h.append(el('span', null, x.marche), el('span', 'px', fr(x.niveau, 0))); c.append(h);
+    c.append(el('span', 'tag' + (x.exposition === 2 ? ' hot' : ''), x.etat));
+    const kv = el('div', 'kv');
+    kv.append(el('span', null, 'Depuis'), el('span', null, new Date(x.depuis).toLocaleDateString('fr-FR')));
+    kv.append(el('span', null, 'Écart à la MM200'), el('span', x.ecart_mm200_pct >= 0 ? 'pos' : 'neg', pct(x.ecart_mm200_pct)));
+    c.append(kv);
+    return c;
+  }) : [el('p', 'empty', 'Signal indisponible.')]));
   const au = D.supports.filter((s) => s.statut === 'au support');
   const pr = D.supports.filter((s) => s.statut === 'proche');
   const fill = (id, rows) => { const g = document.getElementById(id); g.replaceChildren(...(rows.length ? rows.map(card) : [el('p', 'empty', 'Aucune pour le moment.')])); };

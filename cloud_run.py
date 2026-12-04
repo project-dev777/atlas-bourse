@@ -185,13 +185,47 @@ def full():
         except Exception:
             pass
     state = {"date": pd.Timestamp.now(tz="Europe/Paris").strftime("%Y-%m-%d %H:%M"), "asof": f"{res['asof']:%Y-%m-%d}",
-             "titres": titres, "envoyes": prev.get("envoyes", {})}
+             "titres": titres, "envoyes": prev.get("envoyes", {}), "indices": indices_signal()}
+    notify_indices(state, prev.get("indices"))
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     build_site(cl, state_rows, agg, ctx, state)
     evaluate(state, {tk: t["cours_analyse"] for tk, t in titres.items()}, holdings(), alm)
     json.dump(state, open(STATE, "w"), ensure_ascii=False)
     tres = [s["action"] for s in state_rows if s["tres_interessante"]]
     print(f"Analyse complète en {time.time() - t0:.0f} s · {len(cl)} titres classés · très intéressantes : {', '.join(tres) or 'aucune'}")
+
+
+def indices_signal():
+    """Stratégie validée : tendance MM200 ×2 + bouclier de volatilité sur S&P 500, Nasdaq-100 et DAX (signal à la clôture)."""
+    from atlas import levier
+    try:
+        d = yf.download(list(levier.MARKETS.values()), period="3y", progress=False, auto_adjust=True)["Close"]
+        d.index = d.index.tz_localize(None) if d.index.tz is not None else d.index
+        return levier.current_state(d)
+    except Exception as e:
+        print(f"signal indices indisponible ({e})")
+        return []
+
+
+def notify_indices(state, prev):
+    cur = {x["marche"]: x for x in state.get("indices", [])}
+    if not cur:
+        return
+    if not prev:                                          # première fois : un état des lieux
+        send_once(state, "indices|init", "📈 Stratégie sur indices : position actuelle",
+                  " · ".join(f"{m} : {x['etat']} depuis le {pd.Timestamp(x['depuis']):%d/%m/%Y}" for m, x in cur.items())
+                  + ". Tu seras prévenu à chaque changement.", priority=3, tags=["chart_with_upwards_trend"])
+        return
+    old = {x["marche"]: x for x in prev}
+    for m, x in cur.items():
+        o = old.get(m)
+        if o and o["exposition"] != x["exposition"]:
+            up = x["exposition"] > o["exposition"]
+            send_once(state, f"indices|{m}|{x['date']}|{x['exposition']}", f"{'📈' if up else '📉'} Stratégie {m} : {x['etat']}",
+                      f"Signal à la clôture du {pd.Timestamp(x['date']):%d/%m/%Y} : {o['etat']} → {x['etat']} "
+                      f"(indice {pc(x['ecart_mm200_pct'])} par rapport à sa moyenne 200 jours). "
+                      "Selon la règle testée, le changement se fait à la séance suivante (ETF ×2 quand investi ×2, ETF ×1 quand ×1, liquidités sinon). "
+                      "Rappel : pertes maximales historiques de −48 % à −81 % selon l'indice.", priority=5, tags=["chart_with_upwards_trend" if up else "chart_with_downwards_trend"])
 
 
 def check():
@@ -222,7 +256,7 @@ def build_site(cl, sup, agg, ctx, state):
     payload = {"date": state["date"], "asof": state["asof"], "classement": pub_cl, "supports": pub_sup,
                "test": {"n": m3.get("n"), "moyen": m3.get("moyen"), "base": m3.get("base"), "avantage": m3.get("avantage"),
                         "gagnants": m3.get("gagnants"), "casse": m3.get("casse")},
-               "contexte": {"titre": ctx.get("titre"), "texte": ctx.get("texte")}}
+               "contexte": {"titre": ctx.get("titre"), "texte": ctx.get("texte")}, "indices": state.get("indices", [])}
     tpl = open(os.path.join(HERE, "site_template.html"), encoding="utf-8").read()
     os.makedirs(SITE, exist_ok=True)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(
