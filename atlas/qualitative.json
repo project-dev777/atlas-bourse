@@ -252,7 +252,7 @@
   "risks": "Dépendance à quelques clients (Amazon, Microsoft), perte possible de contrats ASIC, cyclicité",
   "catalysts": "Contrats ASIC, optique 1,6 T, capex IA"
  },
- "ROG.SW": {
+ "RO.SW": {
   "moat": 8,
   "position": "Leader mondial",
   "moat_src": "Oncologie et diagnostic (n°1 mondial), pipeline et brevets, intégration pharma + diagnostic",
