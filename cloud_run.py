@@ -94,8 +94,8 @@ def evaluate(state, prices, hold, alm):
         # 1. achat : le cours redescend sur un support (règle testée sur l'historique)
         if sup and hi20 and -S.NEAR <= p / sup - 1 <= S.NEAR and hi20 >= sup * (1 + S.APPROACH):
             good = s.get("hist_ok") and (s.get("score") is None or s["score"] >= 5.5) and s.get("ia") != "affaiblit"
-            hist = (f"Historique sur ce titre : {pc(s['hist_rdt_3m_pct'])} en 3 mois en moyenne après un achat au support "
-                    f"({s['hist_gagnants_3m_pct']:.0f} % de gagnants, {s['hist_casse_pct']:.0f} % de supports cassés).") if s.get("hist_rdt_3m_pct") is not None else ""
+            hist = (f"Historique sur ce titre : {pc(s['hist_rdt_pct'])} en 6 mois en moyenne après un achat au support "
+                    f"({s['hist_gagnants_pct']:.0f} % de gagnants, {s['hist_casse_pct']:.0f} % de supports cassés).") if s.get("hist_rdt_pct") is not None else ""
             res = f" Prochaine résistance : {eur(s['resistance'])} ({pc((s['resistance'] / p - 1) * 100)})." if s.get("resistance") else ""
             extra = f" Score ATLAS {s['score']:.1f}".replace(".", ",") + f", lecture IA « {s['ia']} »." if s.get("score") is not None else ""
             send_once(state, f"achat|{tk}|{round(sup, 2)}",
@@ -109,16 +109,19 @@ def evaluate(state, prices, hold, alm):
                 send_once(state, f"alerte|{tk}|{a:g}", f"🔔 Ton alerte {name} : {eur(a)}",
                           f"{name} est à {eur(p)} : ton alerte de prix à {eur(a)} est atteinte"
                           + (f" (support détecté à {eur(sup)})." if sup else "."), priority=4, tags=["bell"])
-        # 3. tes lignes : résistance atteinte avec plus-value, ou support cassé
+        # 3. tes lignes : 6 mois de détention atteints (meilleure sortie testée : revente après ~120 séances, labo du 5/12/2026)
         h = hold.get(tk)
         if h and h.get("pru"):
             gain = p / h["pru"] - 1
-            r = s.get("resistance")
-            if r and p >= r * 0.995 and gain > 0:
-                send_once(state, f"vente|{tk}|{round(r, 2)}", f"💰 Objectif atteint : {name}",
-                          f"{name} à {eur(p)} touche sa résistance de {eur(r)} : plus-value de {pc(gain * 100)} sur ton prix de revient "
-                          f"({eur(h['pru'])}, {h['quantite']:g} titres, {h.get('compte', '')}).", priority=4, tags=["moneybag"])
-            if sup and p < sup * 0.92:
+            da = h.get("date_achat")
+            age = (pd.Timestamp.now() - pd.Timestamp(da)).days if da else None
+            if age is not None and 182 <= age <= 200:
+                send_once(state, f"duree|{tk}|{da}", f"⏳ 6 mois de détention : {name}",
+                          f"Ton achat de {name} du {pd.Timestamp(da):%d/%m/%Y} a 6 mois : {pc(gain * 100)} sur ton prix de revient "
+                          f"({eur(h['pru'])}, {h['quantite']:g} titres, {h.get('compte', '')}). Sur l'historique, revendre après 6 mois a été "
+                          "la meilleure sortie testée pour un achat au support (mieux que viser la résistance ou un objectif de gain).",
+                          priority=4, tags=["hourglass"])
+        if sup and p < sup * 0.92:
                 send_once(state, f"casse|{tk}|{round(sup, 2)}", f"⚠️ Support cassé : {name}",
                           f"{name} à {eur(p)} est passé 8 % sous son support de {eur(sup)} ({pc(gain * 100)} sur ton prix de revient). "
                           "Pour info : sur l'historique, garder après une cassure a en moyenne mieux marché que vendre.", priority=3, tags=["warning"])
@@ -174,8 +177,8 @@ def full():
                                "support": s["support"], "support_touches": s["support_touches"], "resistance": s["resistance"],
                                "hi20": None,
                                "score": s["score_atlas"], "ia": s["lecture_ia"],
-                               "hist_ok": bool((s["hist_avantage_3m_pct"] or 0) > 0 and s["hist_signaux"] >= 20),
-                               "hist_rdt_3m_pct": s["hist_rdt_3m_pct"], "hist_gagnants_3m_pct": s["hist_gagnants_3m_pct"], "hist_casse_pct": s["hist_casse_pct"]}
+                               "hist_ok": bool((s["hist_avantage_pct"] or 0) > 0 and s["hist_signaux"] >= 20),
+                               "hist_rdt_pct": s["hist_rdt_pct"], "hist_gagnants_pct": s["hist_gagnants_pct"], "hist_casse_pct": s["hist_casse_pct"]}
     # hi20 doit être à la même échelle que les niveaux (cours non ajustés, en €) : on le recalcule depuis supports.current
     fac = S.raw_factor(tks)
     for tk in titres:
@@ -253,8 +256,8 @@ def build_site(cl, sup, agg, ctx, state):
     pub_cl = [{k: r.get(k) for k in ("action", "ticker", "prix", "score", "score_combine", "ia_lecture", "ia_texte", "ecart_jv_pct",
                                       "juste_valeur", "pea_eligible", "secteur")} for r in cl]
     pub_sup = [{k: s.get(k) for k in ("action", "ticker", "cours", "statut", "tres_interessante", "support", "support_touches",
-                                      "distance_support_pct", "resistance", "potentiel_resistance_pct", "hist_signaux", "hist_rdt_3m_pct",
-                                      "hist_avantage_3m_pct", "hist_gagnants_3m_pct", "hist_casse_pct", "score_atlas", "lecture_ia")} for s in sup]
+                                      "distance_support_pct", "resistance", "potentiel_resistance_pct", "hist_signaux", "hist_rdt_pct",
+                                      "hist_avantage_pct", "hist_gagnants_pct", "hist_casse_pct", "score_atlas", "lecture_ia")} for s in sup]
     # « pourquoi » sans mention de tes alertes personnelles
     for s, o in zip(sup, pub_sup):
         o["pourquoi"] = s["pourquoi"] if "alerte" not in s["pourquoi"] else ("redescendu sur un support" if s["statut"] == "au support" else "")

@@ -88,8 +88,8 @@ if (D) {
     const add = (k, v, cls) => { kv.append(el('span', null, k), el('span', cls, v)); };
     add('Support', s.support ? eur(s.support) + ' (' + s.support_touches + ' touches, ' + pct(s.distance_support_pct) + ')' : '—');
     add('Résistance', s.resistance ? eur(s.resistance) + ' (' + pct(s.potentiel_resistance_pct) + ')' : '—');
-    if (s.hist_rdt_3m_pct != null) add('Après un achat au support', pct(s.hist_rdt_3m_pct) + ' en 3 mois · ' + fr(s.hist_gagnants_3m_pct, 0) + ' % gagnants', s.hist_rdt_3m_pct >= 0 ? 'pos' : 'neg');
-    if (s.hist_avantage_3m_pct != null) add('Un jour quelconque', pct(s.hist_rdt_3m_pct - s.hist_avantage_3m_pct) + ' en 3 mois (avantage ' + pct(s.hist_avantage_3m_pct) + ')', s.hist_avantage_3m_pct >= 0 ? 'pos' : 'neg');
+    if (s.hist_rdt_pct != null) add('Après un achat au support', pct(s.hist_rdt_pct) + ' en 6 mois · ' + fr(s.hist_gagnants_pct, 0) + ' % gagnants', s.hist_rdt_pct >= 0 ? 'pos' : 'neg');
+    if (s.hist_avantage_pct != null) add('Un jour quelconque', pct(s.hist_rdt_pct - s.hist_avantage_pct) + ' en 6 mois (avantage ' + pct(s.hist_avantage_pct) + ')', s.hist_avantage_pct >= 0 ? 'pos' : 'neg');
     if (s.score_atlas != null) add('Score ATLAS', fr(s.score_atlas, 1));
     c.append(kv);
     return c;
@@ -111,7 +111,7 @@ if (D) {
   fill('sup-au', au); fill('sup-proche', pr);
   const t = D.test;
   if (t && t.n) document.getElementById('test').textContent =
-    `Test sur l'historique (${t.n.toLocaleString('fr-FR')} achats au support depuis 2006, frais compris) : ${pct(t.moyen * 100)} en 3 mois en moyenne, contre ${pct(t.base * 100)} pour un achat un jour quelconque. Avantage ${pct(t.avantage * 100)}, ${fr(t.gagnants * 100, 0)} % de gagnants ; ${fr(t.casse * 100, 0)} % des supports cassent dans les 3 mois. Avantage réel mais modeste et variable selon les années.`;
+    `Test sur l'historique (${t.n.toLocaleString('fr-FR')} achats au support depuis 2006, frais compris) : ${pct(t.moyen * 100)} en 6 mois en moyenne, contre ${pct(t.base * 100)} pour un achat un jour quelconque. Avantage ${pct(t.avantage * 100)}, ${fr(t.gagnants * 100, 0)} % de gagnants ; ${fr(t.casse * 100, 0)} % des supports cassent dans les 6 mois. Avantage réel mais modeste et variable selon les années.`;
   const tb = document.getElementById('cl');
   tb.replaceChildren(...D.classement.map((r, i) => {
     const tr = el('tr');

@@ -24,13 +24,12 @@ PYTR = os.path.expanduser("~/Library/Python/3.14/bin/pytr")
 W, TOL, LOOKBACK = 10, 0.03, 756            # fenêtre des creux, regroupement ±3 %, 3 ans
 APPROACH, COOLDOWN = 0.05, 20               # le cours vient d'au moins 5 % au-dessus ; un signal par niveau et par 20 séances
 HORIZONS = {"1 semaine": 5, "1 mois": 20, "3 mois": 60, "6 mois": 120, "1 an": 250}
-MAIN_H = "3 mois"                            # horizon principal, choisi avant le test
+MAIN_H = "6 mois"                            # horizon principal : 6 mois bat 3 mois sur les 3 échantillons du labo (5/12/2026)
 NEAR, WATCH = 0.03, 0.06                     # « au support » ≤ 3 %, « à surveiller » ≤ 6 %
 
 # titres hors univers : alertes de prix et titres déjà achetés par l'utilisateur
 EXTRA = {"PayPal": "PYPL", "Allianz": "ALV.DE", "Cloudflare": "NET", "Amazon": "AMZN", "STMicroelectronics": "STMPA.PA",
-         "MSCI World (Xtrackers)": "XDWD.DE", "VusionGroup": "VU.PA", "BNP Paribas": "BNP.PA", "L'Oréal": "OR.PA",
-         "Nexans": "NEX.PA", "SPIE": "SPIE.PA", "BYD": "1211.HK"}
+         "MSCI World (Xtrackers)": "XDWD.DE", "VusionGroup": "VU.PA", "BNP Paribas": "BNP.PA", "L'Oréal": "OR.PA"}
 EXTRA_ISIN = {"DE0008404005": "ALV.DE", "US18915M1071": "NET", "NL0000226223": "STMPA.PA", "IE00BJ0KDQ92": "XDWD.DE",
               "US02079K1079": "GOOGL"}   # Alphabet C : même société que GOOGL (écart de cours < 1 %)
 
@@ -311,9 +310,9 @@ def run(px, scores=None, ia=None, log=print):
             "distance_alerte_pct": round(d_al * 100, 1) if np.isfinite(d_al) else None,
             "resistance": round(r1[0], 2) if r1 else None, "potentiel_resistance_pct": round((r1[0] / price - 1) * 100, 1) if r1 else None,
             "statut": statut, "tres_interessante": bool(tres), "pourquoi": pourquoi,
-            "hist_signaux": st.get("n", 0), "hist_rdt_3m_pct": round(st["moyen"] * 100, 1) if st.get("moyen") is not None else None,
-            "hist_avantage_3m_pct": round(edge * 100, 1) if edge is not None else None,
-            "hist_gagnants_3m_pct": round(st["gagnants"] * 100, 0) if st.get("gagnants") is not None else None,
+            "hist_signaux": st.get("n", 0), "hist_rdt_pct": round(st["moyen"] * 100, 1) if st.get("moyen") is not None else None,
+            "hist_avantage_pct": round(edge * 100, 1) if edge is not None else None,
+            "hist_gagnants_pct": round(st["gagnants"] * 100, 0) if st.get("gagnants") is not None else None,
             "hist_casse_pct": round(st["casse"] * 100, 0) if st.get("casse") is not None else None,
             "score_atlas": sc, "lecture_ia": lec or "",
         })

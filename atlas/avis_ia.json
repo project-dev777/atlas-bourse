@@ -1,27 +1,20 @@
 {
  "_note": "Lecture qualitative rédigée par Claude (IA) à partir de l'actualité publique. Elle complète le modèle quantitatif sans le remplacer, n'a pas été validée sur l'historique (impossible sans regard vers le futur) et n'est pas un conseil personnalisé. Chaque lecture est enregistrée dans data/journal_avis_ia.csv pour mesurer sa justesse dans le temps. Échelle : renforce / confirme / nuance / affaiblit = effet de l'actualité sur la vue du modèle.",
- "_date": "2026-11-30",
+ "_date": "2026-12-04",
  "_contexte": {
-  "titre": "Rebond après la correction, la France sous surveillance",
-  "texte": "Semaine du 23 au 27 novembre : fort rebond (S&P 500 +5,6 %, Nasdaq +6,7 %, CAC 40 +2,9 %) après la réintégration de Jensen Huang à la tête de Nvidia le 22 novembre (communiqué officiel). Le rebond reste fragile : rechute du Nasdaq-100 mardi, Nvidia a reperdu près de 10 % de son pic de lundi, et sur le mois de novembre le S&P 500 perd environ 3,7 % et le Nasdaq environ 5 %. Le 27 novembre, S&P a confirmé la note A+ de la France mais abaissé sa perspective à « négative » (déficit attendu à 5,3 % du PIB en 2027) : les trois grandes agences ont désormais une perspective négative.",
-  "lecture": "Le marché est passé de la panique au soulagement en une semaine, sans que les questions de fond (rentabilité des dépenses dans l'IA, enquête de la SEC sur Nvidia) soient tranchées. Les valeurs françaises les plus exposées au risque souverain, les banques en tête, peuvent en souffrir lors du prochain examen de la note. Le modèle quantitatif ne voit ni la gouvernance ni la note de la France, d'où cette lecture.",
-  "sources": [
-   "https://www.babypips.com/analysis/premium-weekly-recap-2026-11-23-27-nvidia-relief-pce-thanksgiving",
-   "https://ceoeconomy.com/article/sp500-best-week-since-april-2025-november-still-down",
-   "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html",
-   "https://www.europe1.fr/economie/lagence-de-notation-sp-maintient-la-note-de-la-france-a-mais-abaisse-la-perspective-a-negative-1246600"
-  ]
+  "titre": "Coup de froid sur l'IA : OpenAI sous son objectif",
+  "texte": "Vendredi 4 décembre, le Wall Street Journal rapporte qu'OpenAI a fini novembre à environ 50 Md$ de revenus annualisés, près de 20 % sous son objectif interne. Les valeurs exposées aux dépenses d'OpenAI décrochent en séance : AMD environ −9 %, Nvidia et Broadcom environ −8 %, SK Hynix et Samsung plus de −6 %, TSMC environ −3,5 %, ASML environ −2 %, Microsoft environ −2,4 % ; Nasdaq environ −2 % (chiffres intrajournaliers, à confirmer à la clôture). Alphabet tient (contrat de puces TPU avec Meta en discussion). La veille, le Nasdaq avait gagné 0,3 % et le CAC 40 était stable ; Air Liquide a touché un record. À venir : emplois américains de novembre (4/12), Fed le 9 décembre, entrée d'Anthropic dans le Nasdaq-100 le 21 décembre, possible annonce d'un rapprochement Tesla-SpaceX avant Noël. Un rapport sur un seul client ne change pas les résultats publiés, mais il pèse sur ce que le marché paie pour la croissance future de l'IA."
  },
  "NVDA": {
-  "actualite": "Jensen Huang, qui avait démissionné le 12 novembre, a été réintégré comme PDG le 22 novembre (communiqué déposé à la SEC) ; le gouvernement américain dit ne pas voir de risque pour la sécurité nationale. Le titre a bondi d'environ 31 % le 23 novembre puis reperdu près de 10 %, soit environ +20 % sur la semaine. L'enquête civile de la SEC (informations données aux investisseurs, comptabilité selon Reuters et le WSJ) reste ouverte ; Jensen Huang est attendu devant le Congrès cette semaine sur les liens avec la Chine. Résultats du 17 novembre très solides (115,8 Md$, +103 %).",
+  "actualite": "Jensen Huang a témoigné devant le Congrès le 3 décembre (titre −0,8 %). Le 4 décembre, environ −8 % en séance après l'article du WSJ sur les revenus d'OpenAI, gros client indirect via les hyperscalers. L'enquête de la SEC reste ouverte. Résultats du 17 novembre très solides (115,8 Md$, +103 %).",
   "pour": [
    "Croissance et marges toujours exceptionnelles, prévision en hausse",
    "Valorisation fortement comprimée après −40 % depuis les plus hauts"
   ],
   "contre": [
+   "Doute sur les revenus d'OpenAI : les commandes de puces dépendent de la capacité des clients à rentabiliser l'IA",
    "L'enquête de la SEC reste ouverte : si les comptes devaient être corrigés, les estimations (base de la juste valeur) seraient revues",
-   "Auditions au Congrès sur la Chine et restrictions à l'export",
-   "Volatilité extrême : −14 % puis +31 % en deux séances"
+   "Auditions au Congrès sur la Chine et restrictions à l'export"
   ],
   "catalyseurs": [
    "Audition de Jensen Huang au Congrès (semaine du 30 novembre)",
@@ -30,22 +23,24 @@
   ],
   "donnees": "La croissance de +103 % est réelle (résultats publiés). Le PER prévisionnel très bas vient de la chute du cours et d'estimations élevées : il serait faux si les comptes devaient être corrigés.",
   "lecture": "nuance",
-  "lecture_txt": "Le retour de Jensen Huang lève le risque de gouvernance le plus immédiat, mais l'enquête de la SEC n'est pas tranchée. Les chiffres d'activité justifient la note du modèle ; le potentiel affiché reste exposé à une éventuelle révision des comptes.",
+  "lecture_txt": "Activité exceptionnelle, mais deux risques s'ajoutent : l'enquête de la SEC et le doute sur la rentabilité des clients de l'IA. Le modèle garde sa note ; la lecture reste prudente.",
   "confiance": "faible",
   "sources": [
+   "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
+   "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
    "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
-   "https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china",
-   "https://www.thedailystar.net/news/world/news/nvidias-accounting-focus-us-sec-investigation-sources-say-4329306"
+   "https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china"
   ]
  },
  "AMD": {
-  "actualite": "Trimestre record publié le 3 novembre : 13,38 Md$ de chiffre d'affaires, data centers 8,55 Md$ (presque doublé) avec le démarrage du MI450. Prévision d'environ 17 Md$ au quatrième trimestre et de plus de 80 % de croissance en 2027 selon Lisa Su. OpenAI, Meta, Microsoft, Anthropic et Oracle utilisent déjà les systèmes Helios. Action −11 % le 13 novembre et −13 % le 20 novembre.",
+  "actualite": "Environ −9 % le 4 décembre : AMD est le plus exposé des fabricants de puces à OpenAI (accord de 6 GW avec bons de souscription pour OpenAI). Rien ne change dans les résultats publiés.",
   "pour": [
    "Accélération spectaculaire de la croissance, carnet de clients de premier plan",
    "Prévision 2027 très supérieure à ce que suppose la juste valeur du modèle"
   ],
   "contre": [
+   "Dépendance à l'accord OpenAI (6 GW) : premier titre touché si OpenAI réduit ses dépenses",
    "Bons de souscription accordés à OpenAI et Meta : jusqu'à 320 millions d'actions, environ 19,6 % de dilution potentielle",
    "Action très volatile, au cœur de la correction des semi-conducteurs"
   ],
@@ -55,17 +50,18 @@
   ],
   "donnees": "Le PER prévisionnel (24) très inférieur au PER actuel (91) s'explique : le bénéfice comptable est réduit par une perte de 1,1 Md$ liée aux bons de souscription, et la croissance attendue est forte.",
   "lecture": "nuance",
-  "lecture_txt": "L'activité est meilleure que ce que suppose la juste valeur du modèle (sous le cours), mais la dilution potentielle et la volatilité du secteur justifient une partie de la prudence. Lecture plutôt plus favorable que le modèle sur l'activité, plus prudente sur le risque.",
+  "lecture_txt": "La croissance des puces MI dépend en grande partie d'un client dont les revenus déçoivent. Lecture prudente maintenue.",
   "confiance": "moyenne",
   "sources": [
+   "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
+   "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
    "https://cryptobriefing.com/amd-q3-2026-earnings-record-revenue/",
    "https://247wallst.com/cards/amd-q3-2026-earnings-amd-01m6hmj4zqap5g5ben7dy2zv78",
-   "https://sec-api.io/insights/amd-q3-2026-earnings-sec-filing-analysis-data-center-revenue-openai-and-meta-warrants-guidance",
-   "https://247wallst.com/investing/2026/11/13/amd-tumbles-11-broadcom-and-intel-slide-6-as-chip-rally-reverses/"
+   "https://sec-api.io/insights/amd-q3-2026-earnings-sec-filing-analysis-data-center-revenue-openai-and-meta-warrants-guidance"
   ]
  },
  "AVGO": {
-  "actualite": "Chute d'environ 10 % le 5 novembre sur les craintes autour des dépenses des data centers, puis −12 % le 20 novembre. En juin, la société avait réitéré (sans le relever) son objectif de 100 Md$ de revenus IA pour l'exercice 2027, ce qui avait déçu. Fin novembre, Morgan Stanley en fait sa valeur préférée dans les semi-conducteurs à la place de Nvidia ; le titre remonte vers 330 $ après être passé sous 280 $.",
+  "actualite": "Environ −8 % le 4 décembre après l'article du WSJ : Broadcom conçoit les puces sur mesure d'OpenAI (accord de 10 GW). Les analystes restent majoritairement à l'achat (Morgan Stanley en fait un titre préféré). Résultats trimestriels attendus le 10 décembre.",
   "pour": [
    "Puces IA sur mesure pour les grands du cloud et réseau Ethernet : position très forte",
    "Croissance des revenus et des bénéfices très élevée"
@@ -75,21 +71,23 @@
    "Dépendance à quelques clients et au cycle des dépenses IA"
   ],
   "catalyseurs": [
-   "Résultats annuels de mi-décembre 2026 (prévision IA 2027)"
+   "Résultats du 10 décembre (prévision sur les puces IA)",
+   "Commandes Google TPU et Meta"
   ],
   "donnees": "Les signalements (PER prévisionnel 15,7 contre 38,9 actuel, croissance de +86 % et +215 %) sont cohérents avec la montée en puissance de l'IA ; pas d'erreur apparente.",
-  "lecture": "confirme",
-  "lecture_txt": "L'actualité ne change pas l'image du modèle : activité très solide, valorisation désormais plus raisonnable, mais forte sensibilité au sentiment sur l'IA. La publication de décembre sera décisive.",
+  "lecture": "nuance",
+  "lecture_txt": "Le carnet de commandes reste énorme, mais une partie dépend d'OpenAI. Passage de « confirme » à « nuance » en attendant les résultats du 10 décembre.",
   "confiance": "moyenne",
   "sources": [
+   "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
+   "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
    "https://www.trefis.com/stock/avgo/articles/623354/what-just-happened-to-broadcom-stock/2026-11-06",
    "https://www.thestar.com.my/tech/tech-news/2026/06/04/broadcom-tumbles-as-revenue-miss-clouds-ai-boom-bets",
-   "https://www.kucoin.com/news/flash/us-markets-plunge-nasdaq-falls-5-28-nvidia-drops-14",
-   "https://www.fxleaders.com/news/2026/11/30/morgan-stanley-shifts-its-top-chip-pick-from-nvidia-to-broadcom-as-avgo-stock-tries-to-resume-uptrend/"
+   "https://www.kucoin.com/news/flash/us-markets-plunge-nasdaq-falls-5-28-nvidia-drops-14"
   ]
  },
  "TSM": {
-  "actualite": "Chiffre d'affaires d'octobre record (586,9 Md TWD, +59,7 % sur un an). Prévision du quatrième trimestre de 52,3 à 54,3 Md$ avec 65 à 67 % de marge brute ; croissance annuelle 2026 relevée à environ 44 % en dollars. Action −9,5 % le 20 novembre dans la correction du secteur. Le 30 novembre, l'indice de Taïwan gagne 4,1 % (soulagement post-électoral, rééquilibrage MSCI).",
+  "actualite": "ADR −3,5 % le 4 décembre avec le secteur. Chiffre d'affaires d'octobre +59,7 % sur un an (NT$ 586,9 Md). Feuille de route CoWoS : jusqu'à 24 piles HBM par puce.",
   "pour": [
    "Quasi-monopole sur les puces les plus avancées, croissance et marges record",
    "Visibilité élevée grâce aux commandes IA"
@@ -104,17 +102,17 @@
   ],
   "donnees": "L'objectif des analystes à +84 % du cours est probablement faussé (mélange d'unités entre l'action de Taïwan et l'ADR, ou objectifs antérieurs à la baisse) : il est déjà borné dans la juste valeur.",
   "lecture": "renforce",
-  "lecture_txt": "Les chiffres publiés confirment la qualité qui place TSMC en tête du modèle. La baisse récente vient du secteur, pas de l'entreprise.",
+  "lecture_txt": "TSMC fabrique pour tous les concepteurs de puces IA (Nvidia, AMD, Broadcom, Google) : l'exposition à un seul client est diluée et la croissance publiée reste très forte.",
   "confiance": "moyenne",
   "sources": [
+   "https://gurufocus.com/news/9240327/tsmc-stocks-fall-353-as-openai-report-drags-asian-and-us-chipmakers",
    "https://pr.tsmc.com/english/news/3349",
    "https://www.mitrade.com/insights/news/live-news/article-8-2244032-20261110",
-   "https://fourweekmba.com/ai-tsmcs-october-sales-jump-59-7-to-a-2026-high-of-nt586-9b/",
-   "https://www.everhint.com/stock-market-news-november-30-2026-morning-update-last-12-hours-pacific-time/"
+   "https://fourweekmba.com/ai-tsmcs-october-sales-jump-59-7-to-a-2026-high-of-nt586-9b/"
   ]
  },
  "ASML.AS": {
-  "actualite": "Troisième trimestre publié le 14 octobre : 11,7 Md€ de ventes, 57,5 % de marge brute ; prévision annuelle resserrée vers le haut (44 à 45 Md€). La société prévoit que sa capacité 2027 et 2028 ne couvrira pas toute la demande et étudie une hausse au-delà de +30 % en 2028 ; des clients veulent commander pour 2029-2030.",
+  "actualite": "Recul limité (−2 %) le 4 décembre ; carnet 2027 annoncé comme plein. ASML vend à tous les fabricants de puces, l'exposition à OpenAI est indirecte.",
   "pour": [
    "Monopole de la lithographie EUV, demande supérieure à l'offre jusqu'en 2028",
    "Visibilité exceptionnelle"
@@ -131,12 +129,13 @@
   "lecture_txt": "Des perspectives de demande rarement aussi fortes, cohérentes avec la note élevée du modèle ; la baisse du cours vient du secteur.",
   "confiance": "moyenne",
   "sources": [
+   "https://www.tradingview.com/news/gurufocus:d88945ca2094b:0-asml-stocks-fall-2-06-as-ai-selloff-tests-its-sold-out-2027-outlook/",
    "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm",
    "https://www.webull.com/news/15745299311371264"
   ]
  },
  "MSFT": {
-  "actualite": "Croissance d'Azure d'environ 48 % ; investissements trimestriels de 45,2 Md$ (+30 %). L'action est restée stable après la publication, mieux accueillie qu'Alphabet.",
+  "actualite": "Environ −2,4 % le 4 décembre : Microsoft est le plus exposé à OpenAI (24,1 Md$ de chiffre d'affaires lié à OpenAI sur l'exercice 2026, participation au capital).",
   "pour": [
    "Croissance du cloud qui accélère",
    "Base de clients entreprises et logiciels difficiles à remplacer"
@@ -149,16 +148,17 @@
    "Résultats de fin janvier 2027"
   ],
   "donnees": "Le free cash-flow très faible est réel : il vient des investissements IA, pas d'une erreur de données.",
-  "lecture": "confirme",
-  "lecture_txt": "L'actualité confirme la vue du modèle : qualité très élevée, rendement attendu proche du marché à cause du poids des investissements.",
+  "lecture": "nuance",
+  "lecture_txt": "Activité cloud solide, mais l'exposition directe à OpenAI devient un risque visible. Passage de « confirme » à « nuance ».",
   "confiance": "moyenne",
   "sources": [
+   "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares",
    "https://www.fierce-network.com/cloud/alphabet-vs-microsoft-earnings-why-investors-see-their-ai-spending-differently",
    "https://www.ciodive.com/news/Microsoft-Google-booming-AI/873258/"
   ]
  },
  "GOOGL": {
-  "actualite": "Google Cloud a plus que doublé (environ 30,7 Md$ selon une source, chiffre à confirmer) ; investissements trimestriels de 51,4 Md$, 195 à 205 Md$ prévus en 2026 et une forte hausse en 2027. La croissance de la recherche ralentit à 12 % et le free cash-flow devient négatif : action −10 % après la publication.",
+  "actualite": "Le titre tient autour de 287 $ le 4 décembre malgré la baisse des valeurs de l'IA : Meta serait proche d'un contrat de plusieurs milliards pour les puces TPU de Google. Gemini profite des difficultés d'OpenAI.",
   "pour": [
    "Cloud en très forte croissance, puces maison (TPU)",
    "Valorisation modérée par rapport aux autres géants"
@@ -172,10 +172,11 @@
    "Décisions antitrust"
   ],
   "donnees": "Free cash-flow faible confirmé (investissements) : la méthode DCF de la juste valeur est donc peu pertinente ici.",
-  "lecture": "nuance",
-  "lecture_txt": "La juste valeur du modèle (+30 % environ) s'appuie surtout sur les objectifs d'analystes ; le free cash-flow négatif et le ralentissement de la recherche invitent à la prudence sur ce potentiel.",
+  "lecture": "confirme",
+  "lecture_txt": "Alphabet est plutôt gagnant si OpenAI ralentit (Gemini, TPU vendus à des tiers). Passage de « nuance » à « confirme ».",
   "confiance": "moyenne",
   "sources": [
+   "https://chipdispatch.com/articles/alphabet-holds-near-287-as-openai-report-sinks-nvidia-amd-arm",
    "https://www.foxbusiness.com/technology/alphabet-microsoft-earnings-reveal-surging-ai-demand-spending-soars",
    "https://www.fierce-network.com/cloud/alphabet-vs-microsoft-earnings-why-investors-see-their-ai-spending-differently"
   ]
@@ -204,7 +205,7 @@
   ]
  },
  "EL.PA": {
-  "actualite": "Troisième trimestre au-dessus des attentes (7,49 Md€, +7,2 % à taux constants). Les lunettes connectées (Meta) et auditives progressent de 20 %, contre près de 100 % au trimestre précédent ; nouveaux lancements prévus pour les fêtes.",
+  "actualite": "Environ −10 % sur un mois et −45 % sur un an ; le titre teste un support vers 169 €. Les lunettes connectées (Meta) se heurtent aux règles européennes de protection de la vie privée.",
   "pour": [
    "Croissance régulière, leader mondial intégré",
    "Relais de croissance dans les lunettes connectées et la myopie"
@@ -222,6 +223,7 @@
   "lecture_txt": "Le modèle classe EssilorLuxottica dernier, surtout pour la valorisation et la tendance du cours ; l'activité publiée est meilleure que ce que ce rang laisse penser. La valorisation reste le vrai frein.",
   "confiance": "moyenne",
   "sources": [
+   "https://www.ideal-investisseur.fr/en/stock-news/essilorluxottica-shares-lose-nearly-10-over-one-month-and-test-their-support/30896.html",
    "https://fashionunited.com/news/business/dtc-and-wearables-propel-essilorluxottica-to-7-49-billion-euros-in-q3/2026102175293",
    "https://mixed-news.com/en/essilorluxottica-q3-2026-wearables-revenue-up-20-percent/"
   ]
@@ -296,7 +298,7 @@
   ]
  },
  "AI.PA": {
-  "actualite": "Chiffre d'affaires du troisième trimestre de 7,26 Md€, au-dessus des attentes, avec +3 % en comparable ; croissance similaire attendue au quatrième trimestre. Programme de rachat d'actions de 4 Md€ en cours ; la Grande Industrie reste faible.",
+  "actualite": "Record historique à 196,20 € le 4 décembre (+7 % sur un mois, +13 % sur trois mois).",
   "pour": [
    "Contrats de long terme très défensifs",
    "Rachat d'actions important"
@@ -313,12 +315,13 @@
   "lecture_txt": "Société de grande qualité mais chère pour sa croissance : l'actualité confirme le rendement attendu modeste du modèle.",
   "confiance": "moyenne",
   "sources": [
+   "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-shares-hit-a-record-high-touching-eur196-20-intraday/31013.html",
    "https://www.abcbourse.com/marches/air-liquide-publie-un-chiffre-d-affaires-superieur-aux-attentes-au-3e-trimestre_705150",
    "https://www.easybourse.com/industrie/news/1540501/tierce-pour-air-liquide-croissance-investissements-records-rachat-actions.html"
   ]
  },
  "SAN.PA": {
-  "actualite": "Troisième trimestre solide : 14,4 Md€ de ventes (+14,3 % à taux constants), Dupixent à 5,7 Md€ ; prévisions 2026 relevées (ventes +13 à 15 %, bénéfice par action +15 à 17 %). Arrêt de l'amlitelimab et de l'itepekimab, revers pour la suite après Dupixent. L'action a gagné environ 5,6 % le jour de la publication mais reste en baisse sur l'année. Fin novembre, plusieurs relèvements de recommandations (Barclays à « surpondérer », Citi à « acheter », objectifs à 120 €), selon la presse boursière.",
+  "actualite": "Avis partagés : UBS passe à l'achat (objectif 120 €) le 3 décembre, Berenberg passe à conserver (105 €) le 4 décembre. Titre vers 100,6 €.",
   "pour": [
    "Croissance forte, prévisions relevées",
    "Valorisation basse (PER prévisionnel inférieur à 10)"
@@ -332,16 +335,17 @@
    "Nouvelles données cliniques"
   ],
   "donnees": "Le PER prévisionnel (8,9) bien inférieur au PER actuel (24,5) s'explique par les éléments comptables non récurrents du bénéfice publié ; cohérent avec le bénéfice des activités.",
-  "lecture": "renforce",
-  "lecture_txt": "La publication confirme la valorisation attractive repérée par le modèle ; le vrai risque est l'après-Dupixent, à surveiller.",
+  "lecture": "confirme",
+  "lecture_txt": "Les relèvements de novembre restent valables mais le consensus se divise : passage de « renforce » à « confirme ».",
   "confiance": "moyenne",
   "sources": [
+   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-03-avis-danalystes-france-de-nouveaux-avis-positifs-sur-sanofi-et-valeo.html",
    "https://www.zacks.com/stock/news/3019711/sanofi-q3-earnings-sales-beat-2026-view-up-shares-rise",
    "https://www.marketbeat.com/instant-alerts/transcript-sanofi-q3-earnings-call-highlights-2026-10-30/"
   ]
  },
  "LR.PA": {
-  "actualite": "Ventes des neuf premiers mois de 8,3 Md€ (+19,5 %), objectifs annuels relevés grâce aux data centers et à la transition énergétique ; marge opérationnelle visée de 20,5 à 21 %.",
+  "actualite": "JP Morgan reste à surpondérer mais abaisse son objectif de 200 € à 195 €.",
   "pour": [
    "Croissance forte tirée par les data centers",
    "Marge élevée et acquisitions disciplinées"
@@ -354,15 +358,15 @@
    "Résultats annuels de février 2027"
   ],
   "donnees": "Pas d'anomalie détectée.",
-  "lecture": "renforce",
-  "lecture_txt": "Les relèvements d'objectifs sont meilleurs que ce que suppose le score moyen du modèle.",
+  "lecture": "confirme",
+  "lecture_txt": "Avis toujours favorable mais objectif réduit : passage de « renforce » à « confirme ».",
   "confiance": "moyenne",
   "sources": [
    "https://www.connaissancedesenergies.org/afp/legrand-releve-ses-objectifs-annuels-porte-par-les-centres-de-donnees-et-la-transition-energetique-261105"
   ]
  },
  "SAF.PA": {
-  "actualite": "Chiffre d'affaires du troisième trimestre de 9,0 Md€ (+14,7 %), 535 moteurs LEAP livrés ; objectifs 2026 confirmés (plus de 2 100 LEAP). Croissance des pièces de rechange qui ralentit, prudence sur la chaîne d'approvisionnement et le conflit au Moyen-Orient.",
+  "actualite": "Le 3 décembre, Safran annonce vouloir racheter le contrôle de Theon (optronique de défense, Grèce) à 47 € par action, prime de 62 %. Le titre franchit 314 € le 4 décembre.",
   "pour": [
    "Base installée de moteurs qui génère des revenus après-vente pendant des décennies",
    "Objectifs confirmés"
@@ -376,15 +380,16 @@
   ],
   "donnees": "Pas d'anomalie détectée.",
   "lecture": "confirme",
-  "lecture_txt": "L'actualité confirme une activité solide mais une valorisation déjà élevée, en ligne avec le modèle.",
+  "lecture_txt": "Acquisition de taille modeste qui renforce la défense ; l'activité moteurs (LEAP, après-vente) reste le moteur. Lecture inchangée.",
   "confiance": "moyenne",
   "sources": [
+   "https://www.ideal-investisseur.fr/en/stock-news/safran-shares-break-through-their-eur314-20-resistance-and-extend-their-rebound/31055.html",
    "https://www.safran-group.com/fr/espace-presse/safran-publie-son-chiffre-affaires-du-3e-trimestre-2026-2026-10-23",
    "https://www.ideal-investisseur.fr/en/stock-news/safran-eur9-billion-revenue-in-third-quarter-14-7-spare-parts-growth-slows/27825.html"
   ]
  },
  "AIR.PA": {
-  "actualite": "74 avions livrés en octobre, 621 depuis janvier (+6,2 %) ; objectif d'environ 870 livraisons maintenu, ce qui exige près de 108 livraisons par mois en novembre et décembre. Conflit avec un motoriste depuis février.",
+  "actualite": "Rebond de 6,5 % sur la semaine au 3 décembre (deux contrats d'hélicoptères), malgré une baisse d'objectif à 195 € chez un courtier et une dégradation de Redburn.",
   "pour": [
    "Carnet de commandes de près de dix ans",
    "202 commandes brutes en octobre"
@@ -407,7 +412,7 @@
   ]
  },
  "HO.PA": {
-  "actualite": "Prises de commandes de 19,1 Md€ sur neuf mois (+15 % en organique), portées par le réarmement européen et la constellation Iris². Le secteur de la défense réagit aux annonces liées à un éventuel plan de paix en Ukraine.",
+  "actualite": "BofA relève son objectif de 315 € à 320 € le 1er décembre ; titre vers 243 € après le détachement du dividende.",
   "pour": [
    "Commandes en forte hausse, positions souveraines",
    "Budgets de défense européens en hausse durable"
@@ -453,7 +458,7 @@
   ]
  },
  "GLE.PA": {
-  "actualite": "Résultat net record au troisième trimestre (1,888 Md€, +24 %), rentabilité des fonds propres tangibles de 13 % ; rachat d'actions de 1,5 Md€ achevé ; distribution du capital excédentaire au-delà de 13 % de ratio CET1. Le 27 novembre, S&P a abaissé la perspective de la note de la France à « négative » (note A+ maintenue).",
+  "actualite": "JP Morgan reste neutre mais relève son objectif de 83 € à 85 €. La perspective négative de S&P sur la France (27 novembre) pèse toujours sur les banques françaises.",
   "pour": [
    "Redressement de la rentabilité, retours aux actionnaires élevés",
    "Valorisation encore basse"
@@ -542,5 +547,327 @@
   "sources": [
    "https://global.morningstar.com/en-gb/etfs/ai-stocks-power-best-emerging-market-etf-returns-since-2016"
   ]
+ },
+ "ANT": {
+  "actualite": "Introduite au Nasdaq le 19 novembre à 83 $ (ouverture 111,50 $, 81 à 93 Md$ levés, record). Chute jusque vers 74 $ puis rebond : clôture à 121,04 $ le 3 décembre, déjà 10e capitalisation américaine. Entrée dans le Nasdaq-100 le 21 décembre ; Baird à surperformer (objectif 125 $).",
+  "pour": [
+   "Croissance très forte des revenus de Claude, surtout auprès des entreprises",
+   "Entrée dans le Nasdaq-100 : achats des fonds indiciels"
+  ],
+  "contre": [
+   "Seulement 11 séances d'historique : aucune statistique fiable possible",
+   "Déblocage d'actions (jusqu'à 303 millions) en décembre",
+   "L'article sur OpenAI rappelle que les revenus de l'IA peuvent décevoir"
+  ],
+  "catalyseurs": [
+   "Entrée dans le Nasdaq-100 (21 décembre)",
+   "Fin des périodes de blocage",
+   "Premiers résultats trimestriels de société cotée"
+  ],
+  "donnees": "Historique trop court pour le modèle et pour les supports : cours et lecture seulement.",
+  "lecture": "nuance",
+  "lecture_txt": "Titre très récent et très volatil (−33 % puis +60 % en deux semaines). Rien n'est mesurable sur l'historique ; à suivre, pas à noter. Note : Claude est développé par Anthropic, ce qui crée un conflit d'intérêts possible dans cette lecture.",
+  "confiance": "faible",
+  "sources": [
+   "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+   "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+  ]
+ },
+ "SPCX": {
+  "actualite": "Cotée depuis juin 2026 (record d'introduction avant Anthropic). Discussions de rapprochement tout en actions avec Tesla confirmées ; la présidente de Tesla a dit le 4 décembre qu'aucun accord n'est signé (SPCX −2,2 %). Depuis le 20 octobre, SpaceX −6 % (138,70 $) ; Bernstein voit près de 100 % de potentiel.",
+  "pour": [
+   "Starlink : forte croissance et rentabilité",
+   "Quasi-monopole des lancements commerciaux"
+  ],
+  "contre": [
+   "Dilution possible de 40 à 50 % pour les actionnaires de SpaceX selon P. Kedrosky",
+   "Gouvernance : Musk garderait environ 76 % des droits de vote",
+   "122 séances d'historique seulement"
+  ],
+  "catalyseurs": [
+   "Annonce éventuelle de la fusion avant Noël",
+   "Lancements Starship"
+  ],
+  "donnees": "Historique trop court pour le modèle et les supports : cours et lecture seulement.",
+  "lecture": "nuance",
+  "lecture_txt": "Le rapprochement avec Tesla, plus cher en bourse, risque de diluer les actionnaires de SpaceX. Incertitude forte jusqu'à l'annonce.",
+  "confiance": "faible",
+  "sources": [
+   "https://www.benzinga.com/markets/prediction-markets/26/12/63892788/spacex-tesla-merger-dilution-kedrosky",
+   "https://theprimary.com/business/2026-12-04/tesla-spacex-merger-talks-robyn-denholm"
+  ]
+ },
+ "TSLA": {
+  "actualite": "Discussions avancées de fusion tout en actions avec SpaceX (Bloomberg) : +3,4 % puis −2,3 % le 4 décembre après la confirmation qu'aucun accord n'est signé. +14 % depuis le 20 octobre (426,50 $). Piper Sandler attend +8 % à l'annonce.",
+  "pour": [
+   "Fusion potentielle avec SpaceX (Starlink, lancements)",
+   "Stockage d'énergie en forte croissance"
+  ],
+  "contre": [
+   "Valorisation déjà très élevée, ventes de voitures en recul",
+   "Gouvernance : contrôle accru de Musk après fusion"
+  ],
+  "catalyseurs": [
+   "Annonce de fusion avant Noël",
+   "Livraisons du 4e trimestre (début janvier)",
+   "Robotaxi"
+  ],
+  "donnees": "Le cours anticipe déjà une partie de la fusion.",
+  "lecture": "nuance",
+  "lecture_txt": "Le titre bouge sur la fusion plus que sur l'automobile ; la lecture reste prudente tant que les termes ne sont pas connus.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-reportedly-aim-announce-192515923.html"
+  ]
+ },
+ "AAPL": {
+  "actualite": "+4,6 % sur la semaine passée ; litige avec OpenAI (accès non autorisé à des informations confidentielles). Peu exposée aux dépenses d'OpenAI.",
+  "pour": [
+   "Écosystème et services très rentables",
+   "Peu exposée au doute sur les dépenses IA"
+  ],
+  "contre": [
+   "Valorisation élevée pour une croissance modeste",
+   "Dépendance à la Chine"
+  ],
+  "catalyseurs": [
+   "Ventes de fin d'année (résultats fin janvier)"
+  ],
+  "donnees": "Pas de changement dans les chiffres publiés.",
+  "lecture": "confirme",
+  "lecture_txt": "Valeur refuge relative dans la tech pendant la baisse des valeurs de l'IA ; rien ne change la lecture du modèle.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.tradingview.com/news/stocktwits:023a2d9a0094b:0-spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/"
+  ]
+ },
+ "PLTR": {
+  "actualite": "+19 % la semaine passée (contrat de 300 M$ sur 5 ans avec la défense polonaise), participation du family office de S. Druckenmiller ; ventes d'ARK et du directeur technique (20 M$, plan programmé). Recul avec les valeurs de l'IA.",
+  "pour": [
+   "Contrats de défense en Europe",
+   "Forte croissance commerciale aux États-Unis"
+  ],
+  "contre": [
+   "Valorisation extrême",
+   "Ventes d'initiés",
+   "Sensible au sentiment sur l'IA"
+  ],
+  "catalyseurs": [
+   "Contrats publics",
+   "Résultats début février"
+  ],
+  "donnees": "Le PER très élevé rend la juste valeur peu fiable.",
+  "lecture": "nuance",
+  "lecture_txt": "Bonne dynamique d'activité mais valorisation qui ne laisse aucune marge d'erreur.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.thestreet.com/investing/stocks/cathie-wood-sells-10-9-million-of-surging-ai-stock-palantir-pltr",
+   "https://www.streetinsider.com/Investing/Palantir+stock+slips+amid+AI+revenue+concerns+and+insider+sales/27438872.html"
+  ]
+ },
+ "MU": {
+  "actualite": "Résultats de fin septembre largement au-dessus des attentes (54,2 Md$ de chiffre d'affaires, BPA 33,42 $), prévision d'environ 61,5 Md$ pour le trimestre en cours ; 16 contrats à prix plancher (environ 100 Md$). Recul avec les valeurs de la mémoire le 4 décembre.",
+  "pour": [
+   "Contrats à prix plancher : visibilité rare pour la mémoire",
+   "HBM4 en montée (plus de 1 Md$)"
+  ],
+  "contre": [
+   "Part de marché HBM en baisse (18 %)",
+   "Cycle de la mémoire : retournement possible"
+  ],
+  "catalyseurs": [
+   "Résultats du trimestre (mi-décembre)"
+  ],
+  "donnees": "Résultats publiés ; la mémoire reste cyclique.",
+  "lecture": "confirme",
+  "lecture_txt": "Les contrats à prix plancher réduisent le risque de cycle ; la baisse du 4 décembre est sectorielle.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.cnbc.com/2026/09/30/micron-mu-q4-earnings-report-2026.html",
+   "https://finance.yahoo.com/markets/stocks/articles/micron-vs-sk-hynix-newcomer-121917460.html"
+  ]
+ },
+ "000660.KS": {
+  "actualite": "Environ −6 % le 4 décembre (KOSPI −4 à −5 %) après l'article sur OpenAI. Record au 2e trimestre (79,3 T₩ de chiffre d'affaires), mais part de marché HBM passée de 58 % à 50 % face à Samsung.",
+  "pour": [
+   "Leader de la HBM, fournisseur principal de Nvidia"
+  ],
+  "contre": [
+   "Part de marché HBM en baisse",
+   "Très sensible au sentiment sur l'IA"
+  ],
+  "catalyseurs": [
+   "Résultats du 4e trimestre (fin janvier)",
+   "Qualification HBM4"
+  ],
+  "donnees": "Résultats publiés solides ; la tendance de part de marché est défavorable.",
+  "lecture": "nuance",
+  "lecture_txt": "Activité record mais perte de parts face à Samsung et forte exposition au doute sur l'IA.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5066211"
+  ]
+ },
+ "MRVL": {
+  "actualite": "Résultats records (3,16 Md$, +52 % ; data centers +75 %) mais le titre recule : la prévision de 3,9 Md$ et l'objectif de plus de 22 Md$ pour l'exercice 2028 n'ont pas battu les attentes les plus hautes. Nouvelle baisse le 4 décembre avec le secteur.",
+  "pour": [
+   "Croissance data center très forte"
+  ],
+  "contre": [
+   "Attentes très élevées",
+   "Dépendance à quelques hyperscalers"
+  ],
+  "catalyseurs": [
+   "Contrats de puces sur mesure",
+   "Optique 1,6 T"
+  ],
+  "donnees": "Résultats publiés ; la déception porte sur les attentes, pas sur l'activité.",
+  "lecture": "nuance",
+  "lecture_txt": "Activité excellente mais attentes déjà élevées et environnement IA tendu.",
+  "confiance": "moyenne",
+  "sources": [
+   "https://www.indmoney.com/blog/us-stocks/micron-vs-sk-hynix-vs-samsung-ai-memory-stocks"
+  ]
+ },
+ "RR.L": {
+  "actualite": "Hausse de 2,9 à 3,6 % le 3 décembre (vers 1 415 p) ; objectif moyen des analystes 1 712 p.",
+  "pour": [
+   "Marges et flux de trésorerie en forte hausse",
+   "Heures de vol élevées"
+  ],
+  "contre": [
+   "Valorisation après un fort parcours"
+  ],
+  "catalyseurs": [
+   "Point d'activité début 2027"
+  ],
+  "donnees": "Pas de changement dans les chiffres publiés.",
+  "lecture": "confirme",
+  "lecture_txt": "Redressement confirmé, pas d'actualité défavorable.",
+  "confiance": "faible",
+  "sources": [
+   "https://finanzen.ch/nachrichten/aktien/rolls-royce-aktie-kursbewegung-03-12-2026-1035061953"
+  ]
+ },
+ "RO.SW": {
+  "actualite": "Pas d'actualité marquante trouvée début décembre.",
+  "pour": [
+   "Leader oncologie et diagnostic"
+  ],
+  "contre": [
+   "Brevets, prix des médicaments aux États-Unis"
+  ],
+  "catalyseurs": [
+   "Lectures cliniques (obésité)"
+  ],
+  "donnees": "Aucune nouvelle donnée.",
+  "lecture": "confirme",
+  "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
+  "confiance": "faible",
+  "sources": []
+ },
+ "KGH.WA": {
+  "actualite": "−3 % lors d'une séance récente (250,45 zł). Dépend surtout des cours du cuivre et de l'argent.",
+  "pour": [
+   "Cuivre porté par l'électrification et les data centers"
+  ],
+  "contre": [
+   "Taxe minière, contrôle de l'État polonais"
+  ],
+  "catalyseurs": [
+   "Prix du cuivre"
+  ],
+  "donnees": "Aucune nouvelle donnée d'entreprise.",
+  "lecture": "confirme",
+  "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
+  "confiance": "faible",
+  "sources": [
+   "https://uk.investing.com/news/stock-market-news/poland-shares-higher-at-close-of-trade-wig30-up-072-5019415"
+  ]
+ },
+ "1211.HK": {
+  "actualite": "Pas d'actualité spécifique trouvée début décembre ; la guerre des prix en Chine et les droits de douane restent les sujets de fond.",
+  "pour": [
+   "Coûts parmi les plus bas, export en forte hausse"
+  ],
+  "contre": [
+   "Marges sous pression en Chine"
+  ],
+  "catalyseurs": [
+   "Ventes de décembre"
+  ],
+  "donnees": "Aucune nouvelle donnée.",
+  "lecture": "nuance",
+  "lecture_txt": "Le contexte sectoriel chinois reste difficile.",
+  "confiance": "faible",
+  "sources": []
+ },
+ "XPEV": {
+  "actualite": "Pas d'actualité spécifique trouvée début décembre.",
+  "pour": [
+   "Technologie et partenariat Volkswagen"
+  ],
+  "contre": [
+   "Pertes, concurrence féroce"
+  ],
+  "catalyseurs": [
+   "Livraisons mensuelles"
+  ],
+  "donnees": "Aucune nouvelle donnée.",
+  "lecture": "nuance",
+  "lecture_txt": "Constructeur non rentable dans un marché en guerre des prix.",
+  "confiance": "faible",
+  "sources": []
+ },
+ "DSY.PA": {
+  "actualite": "Changement de direction : Bernard Charlès quitte son rôle exécutif ; le groupe mise sur l'IA industrielle.",
+  "pour": [
+   "Logiciels incontournables dans l'industrie"
+  ],
+  "contre": [
+   "Croissance ralentie, transition de direction"
+  ],
+  "catalyseurs": [
+   "Résultats annuels (février)"
+  ],
+  "donnees": "Pas de nouveaux chiffres.",
+  "lecture": "nuance",
+  "lecture_txt": "Transition de direction pendant une phase de croissance faible.",
+  "confiance": "faible",
+  "sources": []
+ },
+ "NEX.PA": {
+  "actualite": "Pas d'actualité spécifique trouvée début décembre.",
+  "pour": [
+   "Câbles haute tension : carnet pluriannuel"
+  ],
+  "contre": [
+   "Exécution des projets, cuivre"
+  ],
+  "catalyseurs": [
+   "Commandes offshore"
+  ],
+  "donnees": "Aucune nouvelle donnée.",
+  "lecture": "confirme",
+  "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
+  "confiance": "faible",
+  "sources": []
+ },
+ "SPIE.PA": {
+  "actualite": "Pas d'actualité spécifique trouvée début décembre.",
+  "pour": [
+   "Électrification, data centers"
+  ],
+  "contre": [
+   "Marges faibles"
+  ],
+  "catalyseurs": [
+   "Acquisitions"
+  ],
+  "donnees": "Aucune nouvelle donnée.",
+  "lecture": "confirme",
+  "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
+  "confiance": "faible",
+  "sources": []
  }
 }

@@ -25,6 +25,20 @@ UNIVERSE = {
     "Arrow Electronics": "ARW",
     "AMD": "AMD",
     "TSMC": "TSM",
+    "Dassault Systèmes": "DSY.PA",
+    "SPIE": "SPIE.PA",
+    "Nexans": "NEX.PA",
+    "Roche": "RO.SW",
+    "Rolls-Royce": "RR.L",
+    "KGHM Polska Miedź": "KGH.WA",
+    "BYD": "1211.HK",
+    "Xpeng": "XPEV",
+    "Palantir": "PLTR",
+    "Apple": "AAPL",
+    "Tesla": "TSLA",
+    "SK Hynix": "000660.KS",
+    "Micron": "MU",
+    "Marvell": "MRVL",
 }
 
 ETFS = {"PAEEM.PA"}
@@ -96,4 +110,8 @@ ISINS = {
     "GOOGL": "US02079K3059", "SAF.PA": "FR0000073272", "MSFT": "US5949181045", "GLE.PA": "FR0000130809",
     "RACE.MI": "NL0011585146", "AIR.PA": "NL0000235190", "LR.PA": "FR0010307819", "PAEEM.PA": "FR0013412020",
     "ARW": "US0427351004", "AMD": "US0079031078", "TSM": "US8740391003",
+    "DSY.PA": "FR0014003TT8", "SPIE.PA": "FR0012757854", "NEX.PA": "FR0000044448", "RO.SW": "CH0012032048",
+    "RR.L": "GB00B63H8491", "KGH.WA": "PLKGHM000017", "1211.HK": "CNE100000296", "XPEV": "US98422D1054",
+    "PLTR": "US69608A1088", "AAPL": "US0378331005", "TSLA": "US88160R1014", "000660.KS": "KR7000660001",
+    "MU": "US5951121038", "MRVL": "US5738741041",
 }
