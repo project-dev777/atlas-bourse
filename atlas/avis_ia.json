@@ -1,37 +1,37 @@
 {
  "_note": "Lecture qualitative rédigée par Claude (IA) à partir de l'actualité publique. Elle complète le modèle quantitatif sans le remplacer, n'a pas été validée sur l'historique (impossible sans regard vers le futur) et n'est pas un conseil personnalisé. Chaque lecture est enregistrée dans data/journal_avis_ia.csv pour mesurer sa justesse dans le temps. Échelle : renforce / confirme / nuance / affaiblit = effet de l'actualité sur la vue du modèle.",
- "_date": "2026-12-04",
+ "_date": "2026-12-05",
  "_contexte": {
-  "titre": "Coup de froid sur l'IA : OpenAI sous son objectif",
-  "texte": "Vendredi 4 décembre, le Wall Street Journal rapporte qu'OpenAI a fini novembre à environ 50 Md$ de revenus annualisés, près de 20 % sous son objectif interne. Les valeurs exposées aux dépenses d'OpenAI décrochent en séance : AMD environ −9 %, Nvidia et Broadcom environ −8 %, SK Hynix et Samsung plus de −6 %, TSMC environ −3,5 %, ASML environ −2 %, Microsoft environ −2,4 % ; Nasdaq environ −2 % (chiffres intrajournaliers, à confirmer à la clôture). Alphabet tient (contrat de puces TPU avec Meta en discussion). La veille, le Nasdaq avait gagné 0,3 % et le CAC 40 était stable ; Air Liquide a touché un record. À venir : emplois américains de novembre (4/12), Fed le 9 décembre, entrée d'Anthropic dans le Nasdaq-100 le 21 décembre, possible annonce d'un rapprochement Tesla-SpaceX avant Noël. Un rapport sur un seul client ne change pas les résultats publiés, mais il pèse sur ce que le marché paie pour la croissance future de l'IA.",
-  "lecture": "Lecture : choc de sentiment sur les valeurs les plus exposées à OpenAI (AMD, Broadcom, Microsoft, Nvidia passent ou restent en « nuance »), sans changement des résultats publiés. Les titres moins dépendants d'un client unique (TSMC, ASML, Alphabet, Apple) sont relativement épargnés. Pour la stratégie sur support, une baisse rapide de ce type crée justement des touches de support : la règle testée reste la même (achat au support, revente après 6 mois)."
+  "titre": "Les puces décrochent, Nvidia publie ses comptes en retard",
+  "texte": "Clôture du vendredi 4 décembre : S&P 500 −1,47 % (7 297), Nasdaq −2,37 %, indice des semi-conducteurs de Philadelphie −6,4 %. Nvidia et Broadcom perdent environ 7,8 %. Deux causes : l'article du Wall Street Journal sur les revenus d'OpenAI (environ 50 Md$ annualisés, près de 20 % sous l'objectif, chiffres que Reuters n'a pas pu vérifier) et le dépôt par Nvidia d'un avis de retard pour ses comptes trimestriels (premier depuis 2006). Emploi américain de novembre : −6 000 postes contre +80 000 attendus, révisions de −78 000, chômage à 4,0 % (baisse due à des sorties de la population active). Le CAC 40 finit à 8 347 (−0,22 %) après un plus haut de trois mois en séance, +2,35 % sur la semaine ; STMicro et Schneider parmi les plus fortes baisses. Sur la semaine, le S&P 500 est stable. À venir : comptes de Nvidia annoncés pour mercredi 9/12, Fed le 9/12, résultats de Broadcom le 10/12.",
+  "lecture": "Lecture : le doute sur la rentabilité de l'IA se double d'un risque propre à Nvidia (contrôle interne et respect des règles d'exportation). Nvidia passe en « affaiblit » jusqu'au dépôt de ses comptes : il sort donc des titres « très intéressants » même au support. Les autres valeurs des puces gardent leur lecture : la baisse est sectorielle, leurs résultats publiés ne changent pas. Le marché du travail américain ralentit, ce qui rend la Fed du 9/12 moins prévisible."
  },
  "NVDA": {
-  "actualite": "Jensen Huang a témoigné devant le Congrès le 3 décembre (titre −0,8 %). Le 4 décembre, environ −8 % en séance après l'article du WSJ sur les revenus d'OpenAI, gros client indirect via les hyperscalers. L'enquête de la SEC reste ouverte. Résultats du 17 novembre très solides (115,8 Md$, +103 %).",
+  "actualite": "Le 4 décembre, Nvidia a déposé un avis de retard (NT 10-Q) : ses comptes du trimestre clos le 25 octobre ne sont pas publiés dans le délai, une première depuis 2006. Le conseil mène depuis le 8 novembre une enquête interne, avec des avocats extérieurs, sur les relations de Jensen Huang avec une ancienne dirigeante de Megaspeed International, sur des manquements aux règles internes et sur de possibles infractions aux règles d'exportation (livraisons de produits contrôlés à Taïwan réexaminées). Des faiblesses du contrôle interne de l'information financière sont citées. Dépôt des comptes annoncé pour mercredi. Le titre perd 7,8 % à la clôture, aussi à cause de l'article sur OpenAI.",
   "pour": [
    "Croissance et marges toujours exceptionnelles, prévision en hausse",
    "Valorisation fortement comprimée après −40 % depuis les plus hauts"
   ],
   "contre": [
-   "Doute sur les revenus d'OpenAI : les commandes de puces dépendent de la capacité des clients à rentabiliser l'IA",
-   "L'enquête de la SEC reste ouverte : si les comptes devaient être corrigés, les estimations (base de la juste valeur) seraient revues",
-   "Auditions au Congrès sur la Chine et restrictions à l'export"
+   "Comptes trimestriels en retard, faiblesses du contrôle interne citées",
+   "Enquête interne sur de possibles infractions aux règles d'exportation",
+   "Doute sur les revenus d'OpenAI",
+   "Doute sur les revenus d'OpenAI : les commandes de puces dépendent de la capacité des clients à rentabiliser l'IA"
   ],
   "catalyseurs": [
-   "Audition de Jensen Huang au Congrès (semaine du 30 novembre)",
-   "Suites de l'enquête de la SEC (une enquête n'implique pas de sanction)",
+   "Dépôt des comptes trimestriels (annoncé le 9/12)",
+   "Conclusions de l'enquête interne",
    "Résultats de fin février 2027"
   ],
   "donnees": "La croissance de +103 % est réelle (résultats publiés). Le PER prévisionnel très bas vient de la chute du cours et d'estimations élevées : il serait faux si les comptes devaient être corrigés.",
-  "lecture": "nuance",
-  "lecture_txt": "Activité exceptionnelle, mais deux risques s'ajoutent : l'enquête de la SEC et le doute sur la rentabilité des clients de l'IA. Le modèle garde sa note ; la lecture reste prudente.",
-  "confiance": "faible",
+  "lecture": "affaiblit",
+  "lecture_txt": "Un retard de publication lié à une enquête interne et à des faiblesses du contrôle interne touche la fiabilité des chiffres sur lesquels reposent le score et la juste valeur. Tant que les comptes ne sont pas déposés, la lecture passe à « affaiblit » : le support seul ne suffit pas. À revoir dès le dépôt (annoncé le 9/12).",
+  "confiance": "moyenne",
   "sources": [
+   "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/",
    "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
-   "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
-   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
-   "https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china"
+   "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next"
   ]
  },
  "AMD": {
@@ -62,7 +62,7 @@
   ]
  },
  "AVGO": {
-  "actualite": "Environ −8 % le 4 décembre après l'article du WSJ : Broadcom conçoit les puces sur mesure d'OpenAI (accord de 10 GW). Les analystes restent majoritairement à l'achat (Morgan Stanley en fait un titre préféré). Résultats trimestriels attendus le 10 décembre.",
+  "actualite": "−7,8 % à la clôture du 4 décembre avec le secteur (indice des semi-conducteurs −6,4 %), après l'article sur les revenus d'OpenAI, client de ses puces sur mesure. Le partenariat date d'octobre 2025 : rien de nouveau sur l'activité. Résultats le 10 décembre.",
   "pour": [
    "Puces IA sur mesure pour les grands du cloud et réseau Ethernet : position très forte",
    "Croissance des revenus et des bénéfices très élevée"
@@ -183,7 +183,7 @@
   ]
  },
  "SU.PA": {
-  "actualite": "Troisième trimestre record (11,46 Md€, +16,9 % en organique) avec des commandes data centers en hausse à trois chiffres ; objectifs 2026 relevés pour la deuxième fois (croissance organique de 12 à 14 %). Annonce de la plus grosse acquisition de son histoire, financée par 5 à 6 Md€ d'augmentation de capital et 16 à 17 Md€ de dette, finalisation prévue au troisième trimestre 2027.",
+  "actualite": "Parmi les plus fortes baisses du CAC 40 le 4 décembre, entraîné par le recul des valeurs liées aux data centers et à l'IA.",
   "pour": [
    "Exécution excellente, carnet de commandes record",
    "Moteur data centers et électrification"
@@ -575,7 +575,7 @@
   ]
  },
  "SPCX": {
-  "actualite": "Cotée depuis juin 2026 (record d'introduction avant Anthropic). Discussions de rapprochement tout en actions avec Tesla confirmées ; la présidente de Tesla a dit le 4 décembre qu'aucun accord n'est signé (SPCX −2,2 %). Depuis le 20 octobre, SpaceX −6 % (138,70 $) ; Bernstein voit près de 100 % de potentiel.",
+  "actualite": "−4,7 à −4,9 % le 4 décembre : la présidente de Tesla dit que les discussions de fusion progressent sans accord signé, et la baisse des valeurs de l'IA pèse (l'IA est devenue la première activité du groupe). Cotée depuis juin 2026 (record d'introduction avant Anthropic). Discussions de rapprochement tout en actions avec Tesla confirmées ; la présidente de Tesla a dit le 4 décembre qu'aucun accord n'est signé (SPCX −2,2 %). Depuis le 20 octobre, SpaceX −6 % (138,70 $) ; Bernstein voit près de 100 % de potentiel.",
   "pour": [
    "Starlink : forte croissance et rentabilité",
    "Quasi-monopole des lancements commerciaux"
@@ -599,7 +599,7 @@
   ]
  },
  "TSLA": {
-  "actualite": "Discussions avancées de fusion tout en actions avec SpaceX (Bloomberg) : +3,4 % puis −2,3 % le 4 décembre après la confirmation qu'aucun accord n'est signé. +14 % depuis le 20 octobre (426,50 $). Piper Sandler attend +8 % à l'annonce.",
+  "actualite": "Discussions avancées de fusion tout en actions avec SpaceX (Bloomberg) : +3,4 % puis −2,3 % le 4 décembre après la confirmation qu'aucun accord n'est signé. +14 % depuis le 20 octobre (426,50 $). Piper Sandler attend +8 % à l'annonce. Tesla aurait aussi discuté avec Intel d'une fabrication de ses puces IA si son projet Terafab prenait du retard.",
   "pour": [
    "Fusion potentielle avec SpaceX (Starlink, lancements)",
    "Stockage d'énergie en forte croissance"
