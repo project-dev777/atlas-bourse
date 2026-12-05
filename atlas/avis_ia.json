@@ -750,23 +750,6 @@
    "https://finanzen.ch/nachrichten/aktien/rolls-royce-aktie-kursbewegung-03-12-2026-1035061953"
   ]
  },
- "RO.SW": {
-  "actualite": "Pas d'actualité marquante trouvée début décembre.",
-  "pour": [
-   "Leader oncologie et diagnostic"
-  ],
-  "contre": [
-   "Brevets, prix des médicaments aux États-Unis"
-  ],
-  "catalyseurs": [
-   "Lectures cliniques (obésité)"
-  ],
-  "donnees": "Aucune nouvelle donnée.",
-  "lecture": "confirme",
-  "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
-  "confiance": "faible",
-  "sources": []
- },
  "KGH.WA": {
   "actualite": "−3 % lors d'une séance récente (250,45 zł). Dépend surtout des cours du cuivre et de l'argent.",
   "pour": [
@@ -864,6 +847,23 @@
   ],
   "catalyseurs": [
    "Acquisitions"
+  ],
+  "donnees": "Aucune nouvelle donnée.",
+  "lecture": "confirme",
+  "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
+  "confiance": "faible",
+  "sources": []
+ },
+ "ROG.SW": {
+  "actualite": "Pas d'actualité marquante trouvée début décembre.",
+  "pour": [
+   "Leader oncologie et diagnostic"
+  ],
+  "contre": [
+   "Brevets, prix des médicaments aux États-Unis"
+  ],
+  "catalyseurs": [
+   "Lectures cliniques (obésité)"
   ],
   "donnees": "Aucune nouvelle donnée.",
   "lecture": "confirme",

@@ -182,13 +182,6 @@
   "risks": "Prix du cuivre, exécution des grands projets offshore, cyclicité bâtiment",
   "catalysts": "Interconnexions et éolien en mer, réseaux électriques, carnet de commandes"
  },
- "RO.SW": {
-  "moat": 8,
-  "position": "Leader mondial",
-  "moat_src": "Oncologie et diagnostic (n°1 mondial), pipeline et brevets, intégration pharma + diagnostic",
-  "risks": "Expirations de brevets, échecs cliniques, pression sur les prix des médicaments aux États-Unis",
-  "catalysts": "Obésité (rachat Carmot), lectures cliniques, diagnostic"
- },
  "RR.L": {
   "moat": 7,
   "position": "Leader (moteurs gros porteurs)",
@@ -258,5 +251,12 @@
   "moat_src": "Puces sur mesure (ASIC) pour les hyperscalers et optique de data center",
   "risks": "Dépendance à quelques clients (Amazon, Microsoft), perte possible de contrats ASIC, cyclicité",
   "catalysts": "Contrats ASIC, optique 1,6 T, capex IA"
+ },
+ "ROG.SW": {
+  "moat": 8,
+  "position": "Leader mondial",
+  "moat_src": "Oncologie et diagnostic (n°1 mondial), pipeline et brevets, intégration pharma + diagnostic",
+  "risks": "Expirations de brevets, échecs cliniques, pression sur les prix des médicaments aux États-Unis",
+  "catalysts": "Obésité (rachat Carmot), lectures cliniques, diagnostic"
  }
 }
