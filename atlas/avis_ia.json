@@ -1,13 +1,13 @@
 {
  "_note": "Lecture qualitative rédigée par Claude (IA) à partir de l'actualité publique. Elle complète le modèle quantitatif sans le remplacer, n'a pas été validée sur l'historique (impossible sans regard vers le futur) et n'est pas un conseil personnalisé. Chaque lecture est enregistrée dans data/journal_avis_ia.csv pour mesurer sa justesse dans le temps. Échelle : renforce / confirme / nuance / affaiblit = effet de l'actualité sur la vue du modèle.",
- "_date": "2026-12-05",
+ "_date": "2026-12-07",
  "_contexte": {
-  "titre": "Les puces décrochent, Nvidia publie ses comptes en retard",
-  "texte": "Clôture du vendredi 4 décembre : S&P 500 −1,47 % (7 297), Nasdaq −2,37 %, indice des semi-conducteurs de Philadelphie −6,4 %. Nvidia et Broadcom perdent environ 7,8 %. Deux causes : l'article du Wall Street Journal sur les revenus d'OpenAI (environ 50 Md$ annualisés, près de 20 % sous l'objectif, chiffres que Reuters n'a pas pu vérifier) et le dépôt par Nvidia d'un avis de retard pour ses comptes trimestriels (premier depuis 2006). Emploi américain de novembre : −6 000 postes contre +80 000 attendus, révisions de −78 000, chômage à 4,0 % (baisse due à des sorties de la population active). Le CAC 40 finit à 8 347 (−0,22 %) après un plus haut de trois mois en séance, +2,35 % sur la semaine ; STMicro et Schneider parmi les plus fortes baisses. Sur la semaine, le S&P 500 est stable. À venir : comptes de Nvidia annoncés pour mercredi 9/12, Fed le 9/12, résultats de Broadcom le 10/12.",
-  "lecture": "Lecture : le doute sur la rentabilité de l'IA se double d'un risque propre à Nvidia (contrôle interne et respect des règles d'exportation). Nvidia passe en « affaiblit » jusqu'au dépôt de ses comptes : il sort donc des titres « très intéressants » même au support. Les autres valeurs des puces gardent leur lecture : la baisse est sectorielle, leurs résultats publiés ne changent pas. Le marché du travail américain ralentit, ce qui rend la Fed du 9/12 moins prévisible."
+  "titre": "Lundi sous tension : Nvidia rechute, Tesla-SpaceX annulé, la Fed va monter ses taux",
+  "texte": "Lundi 7 décembre (en séance, chiffres provisoires) : Nasdaq environ −1,5 %, S&P 500 environ −0,7 %, Dow stable. Nvidia perd encore environ 8 % après −7,8 % vendredi : comptes trimestriels en retard, faiblesses du contrôle interne (« ton donné par la direction » mis en cause), enquête du ministère de la Justice sur ses liens avec Megaspeed (le ministre dit ne voir aucune preuve d'infraction pénale). Comptes attendus mercredi 9/12, audition à huis clos de Jensen Huang le 10/12. Tesla chute d'environ 10 à 12 % : les discussions de fusion avec SpaceX sont officiellement terminées (désaccord sur la valorisation). Broadcom, AMD et Micron reculent aussi. Paris résiste : CAC 40 vers 8 360-8 380 (+0,2 à +0,4 %), Société Générale +2,5 % (les banques profitent de la hausse des taux), STMicro −2,4 %. La Fed (président Kevin Warsh) devrait relever ses taux mercredi 9/12 de 0,25 point à 4,00-4,25 % (probabilité d'environ 90 % selon les marchés), malgré −6 000 emplois en novembre, car l'inflation reste à 3,8 % ; le gouverneur Waller évoque même 0,5 point. Bitcoin : chute de près de 28 % en quatre jours (plus bas vers 41 700 $, plus de 3,6 Md$ de positions liquidées, crainte liée au chiffrement post-quantique et sorties des ETF), rebond vers 46 000-48 000 $ ; indice de peur extrême.",
+  "lecture": "Lecture : le marché cumule trois chocs — doute sur la rentabilité de l'IA, crise de gouvernance chez Nvidia et Fed qui monte ses taux alors que l'emploi recule (risque de stagflation). Les valeurs de croissance chères et les actifs spéculatifs (puces, Tesla, Bitcoin) sont les plus touchés ; l'Europe, les banques et les valeurs défensives tiennent. Pour la stratégie sur support, ces baisses multiplient les touches de support, mais l'historique montre que les supports cassent plus souvent en marché baissier (2008) : prudence sur la taille des achats tant que la Fed n'a pas parlé."
  },
  "NVDA": {
-  "actualite": "Le 4 décembre, Nvidia a déposé un avis de retard (NT 10-Q) : ses comptes du trimestre clos le 25 octobre ne sont pas publiés dans le délai, une première depuis 2006. Le conseil mène depuis le 8 novembre une enquête interne, avec des avocats extérieurs, sur les relations de Jensen Huang avec une ancienne dirigeante de Megaspeed International, sur des manquements aux règles internes et sur de possibles infractions aux règles d'exportation (livraisons de produits contrôlés à Taïwan réexaminées). Des faiblesses du contrôle interne de l'information financière sont citées. Dépôt des comptes annoncé pour mercredi. Le titre perd 7,8 % à la clôture, aussi à cause de l'article sur OpenAI.",
+  "actualite": "Environ −8 % lundi 7/12 après −7,8 % vendredi (environ 280 Md$ de capitalisation perdus vendredi). Avis de retard des comptes trimestriels, faiblesses du contrôle interne liées à l'enquête du conseil sur Jensen Huang ; Nvidia affirme que les comptes déjà publiés ne contiennent pas d'erreur. Le ministère de la Justice enquête sur ses liens avec Megaspeed (Singapour), sans preuve d'infraction pénale selon le ministre. Dan Ives : titre « sur le banc de touche » tant que la situation n'est pas éclaircie. Comptes attendus le 9/12, audition à huis clos le 10/12.",
   "pour": [
    "Croissance et marges toujours exceptionnelles, prévision en hausse",
    "Valorisation fortement comprimée après −40 % depuis les plus hauts"
@@ -25,17 +25,18 @@
   ],
   "donnees": "La croissance de +103 % est réelle (résultats publiés). Le PER prévisionnel très bas vient de la chute du cours et d'estimations élevées : il serait faux si les comptes devaient être corrigés.",
   "lecture": "affaiblit",
-  "lecture_txt": "Un retard de publication lié à une enquête interne et à des faiblesses du contrôle interne touche la fiabilité des chiffres sur lesquels reposent le score et la juste valeur. Tant que les comptes ne sont pas déposés, la lecture passe à « affaiblit » : le support seul ne suffit pas. À revoir dès le dépôt (annoncé le 9/12).",
+  "lecture_txt": "La question clé est de savoir si des comptes passés devront être corrigés. Tant que les comptes ne sont pas déposés et approuvés par l'auditeur, la lecture reste « affaiblit » : le support seul ne suffit pas.",
   "confiance": "moyenne",
   "sources": [
+   "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+   "https://www.benzinga.com/markets/equities/26/12/63906280/top-analyst-warns-nvidia-delayed-10-q-and-jensen-situation-could-spook-wall-street-worries-around-the-street-will-grow",
    "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
    "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/",
-   "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
-   "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next"
+   "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
   ]
  },
  "AMD": {
-  "actualite": "Environ −9 % le 4 décembre : AMD est le plus exposé des fabricants de puces à OpenAI (accord de 6 GW avec bons de souscription pour OpenAI). Rien ne change dans les résultats publiés.",
+  "actualite": "Nouvelle baisse lundi 7/12 après −9 % en séance vendredi ; AMD reste le plus exposé à OpenAI (accord de 6 GW).",
   "pour": [
    "Accélération spectaculaire de la croissance, carnet de clients de premier plan",
    "Prévision 2027 très supérieure à ce que suppose la juste valeur du modèle"
@@ -62,7 +63,7 @@
   ]
  },
  "AVGO": {
-  "actualite": "−7,8 % à la clôture du 4 décembre avec le secteur (indice des semi-conducteurs −6,4 %), après l'article sur les revenus d'OpenAI, client de ses puces sur mesure. Le partenariat date d'octobre 2025 : rien de nouveau sur l'activité. Résultats le 10 décembre.",
+  "actualite": "−7,8 % vendredi puis nouvelle baisse lundi 7/12 avec les puces. Résultats le 10/12 : la prévision sur les puces IA et la part d'OpenAI dans le carnet seront décisives.",
   "pour": [
    "Puces IA sur mesure pour les grands du cloud et réseau Ethernet : position très forte",
    "Croissance des revenus et des bénéfices très élevée"
@@ -459,7 +460,7 @@
   ]
  },
  "GLE.PA": {
-  "actualite": "JP Morgan reste neutre mais relève son objectif de 83 € à 85 €. La perspective négative de S&P sur la France (27 novembre) pèse toujours sur les banques françaises.",
+  "actualite": "+2,5 % lundi 7/12 (69,51 €), plus forte hausse du CAC 40 : les banques profitent de la hausse attendue des taux de la Fed. JP Morgan neutre, objectif 85 €. La perspective négative de S&P sur la France reste un frein.",
   "pour": [
    "Redressement de la rentabilité, retours aux actionnaires élevés",
    "Valorisation encore basse"
@@ -575,7 +576,7 @@
   ]
  },
  "SPCX": {
-  "actualite": "−4,7 à −4,9 % le 4 décembre : la présidente de Tesla dit que les discussions de fusion progressent sans accord signé, et la baisse des valeurs de l'IA pèse (l'IA est devenue la première activité du groupe). Cotée depuis juin 2026 (record d'introduction avant Anthropic). Discussions de rapprochement tout en actions avec Tesla confirmées ; la présidente de Tesla a dit le 4 décembre qu'aucun accord n'est signé (SPCX −2,2 %). Depuis le 20 octobre, SpaceX −6 % (138,70 $) ; Bernstein voit près de 100 % de potentiel.",
+  "actualite": "Discussions de fusion avec Tesla officiellement terminées lundi 7/12 (désaccord sur la valorisation) : le risque de dilution de 40 à 50 % évoqué par certains analystes disparaît. Le titre avait perdu 4,7 à 4,9 % vendredi avec les valeurs de l'IA.",
   "pour": [
    "Starlink : forte croissance et rentabilité",
    "Quasi-monopole des lancements commerciaux"
@@ -591,7 +592,7 @@
   ],
   "donnees": "Historique trop court pour le modèle et les supports : cours et lecture seulement.",
   "lecture": "nuance",
-  "lecture_txt": "Le rapprochement avec Tesla, plus cher en bourse, risque de diluer les actionnaires de SpaceX. Incertitude forte jusqu'à l'annonce.",
+  "lecture_txt": "Fin d'une incertitude défavorable aux actionnaires de SpaceX, mais historique trop court (environ 125 séances) pour toute statistique.",
   "confiance": "faible",
   "sources": [
    "https://www.benzinga.com/markets/prediction-markets/26/12/63892788/spacex-tesla-merger-dilution-kedrosky",
@@ -599,7 +600,7 @@
   ]
  },
  "TSLA": {
-  "actualite": "Discussions avancées de fusion tout en actions avec SpaceX (Bloomberg) : +3,4 % puis −2,3 % le 4 décembre après la confirmation qu'aucun accord n'est signé. +14 % depuis le 20 octobre (426,50 $). Piper Sandler attend +8 % à l'annonce. Tesla aurait aussi discuté avec Intel d'une fabrication de ses puces IA si son projet Terafab prenait du retard.",
+  "actualite": "Chute d'environ 10 à 12 % lundi 7/12 (vers 362 $) : Tesla annonce dans un document déposé à la SEC que les discussions de fusion avec SpaceX sont terminées, faute d'accord sur la valorisation ; la prime accumulée depuis octobre disparaît. Ventes en Chine décevantes et nouvel examen réglementaire de la conduite autonome évoqués.",
   "pour": [
    "Fusion potentielle avec SpaceX (Starlink, lancements)",
    "Stockage d'énergie en forte croissance"
@@ -615,9 +616,10 @@
   ],
   "donnees": "Le cours anticipe déjà une partie de la fusion.",
   "lecture": "nuance",
-  "lecture_txt": "Le titre bouge sur la fusion plus que sur l'automobile ; la lecture reste prudente tant que les termes ne sont pas connus.",
+  "lecture_txt": "La fusion était déjà dans le cours : son abandon efface une prime, pas l'activité. Mais le titre reste très cher pour des ventes de voitures en recul.",
   "confiance": "moyenne",
   "sources": [
+   "https://tickeron.com/blogs/why-is-tesla-inc-tsla-stock-down-11-74-today-56752/",
    "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-reportedly-aim-announce-192515923.html"
   ]
  },
@@ -667,7 +669,7 @@
   ]
  },
  "MU": {
-  "actualite": "Résultats de fin septembre largement au-dessus des attentes (54,2 Md$ de chiffre d'affaires, BPA 33,42 $), prévision d'environ 61,5 Md$ pour le trimestre en cours ; 16 contrats à prix plancher (environ 100 Md$). Recul avec les valeurs de la mémoire le 4 décembre.",
+  "actualite": "Recul lundi 7/12 avec les valeurs de la mémoire. Résultats trimestriels attendus mi-décembre ; contrats à prix plancher d'environ 100 Md$.",
   "pour": [
    "Contrats à prix plancher : visibilité rare pour la mémoire",
    "HBM4 en montée (plus de 1 Md$)"
@@ -870,5 +872,52 @@
   "lecture_txt": "Pas d'information nouvelle : la lecture suit le modèle.",
   "confiance": "faible",
   "sources": []
+ },
+ "STMPA.PA": {
+  "actualite": "−2,4 % lundi 7/12 (38,87 €) après une des plus fortes baisses du CAC 40 vendredi, entraîné par le recul mondial des semi-conducteurs. Pas de nouvelle propre à l'entreprise.",
+  "pour": [
+   "Exposition à l'automobile et à l'industrie plutôt qu'aux puces IA de data center"
+  ],
+  "contre": [
+   "Cycle automobile et industriel encore faible",
+   "Suit le secteur des puces en cas de baisse générale"
+  ],
+  "catalyseurs": [
+   "Résultats de fin janvier"
+  ],
+  "donnees": "Pas de nouveau chiffre.",
+  "lecture": "nuance",
+  "lecture_txt": "Baisse sectorielle, peu liée à OpenAI ; le cycle de l'entreprise reste faible.",
+  "confiance": "faible",
+  "sources": [
+   "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-attendue-sur-une-note-prudente-lundi-ce7851d3d98efe2d"
+  ]
+ },
+ "BTC-USD": {
+  "actualite": "Chute de près de 28 % en quatre jours (3-6 décembre), la pire depuis mars 2020, avec un plus bas vers 41 700 $ et plus de 3,6 Md$ de positions liquidées en une journée (surtout des paris à la hausse). Déclencheurs cités : crainte sur la solidité du chiffrement face à l'informatique quantique (alerte de la NSA du 2/12, travaux de chercheurs en IA), sorties des ETF au comptant (715 M$ le 3/12). Rebond d'environ 8 % après des clarifications : vers 46 000-48 000 $ lundi 7/12. Indice de peur et d'avidité à 3 (peur extrême).",
+  "pour": [
+   "Excès de vente et liquidations massives : historiquement, ces purges ont souvent précédé des rebonds",
+   "Offre plafonnée, adoption par les ETF"
+  ],
+  "contre": [
+   "Fed qui relève ses taux : liquidité moins abondante, défavorable aux actifs spéculatifs",
+   "Question du chiffrement post-quantique non réglée",
+   "Volatilité extrême : −46 % depuis le plus haut de 90 jours",
+   "Aucune valeur fondamentale mesurable"
+  ],
+  "catalyseurs": [
+   "Décision de la Fed le 9/12",
+   "Flux des ETF au comptant",
+   "Réponses techniques sur la résistance au quantique"
+  ],
+  "donnees": "Pas de comptes : ATLAS ne calcule pas de juste valeur, seulement la tendance, le momentum et les supports. Coté 7 j/7 : seuls les jours ouvrés sont gardés pour rester comparable aux actions.",
+  "lecture": "nuance",
+  "lecture_txt": "Purge spéculative violente dans un contexte de hausse des taux. Le rebond technique est possible, mais le risque de nouvelle baisse reste très élevé ; à réserver à une petite part du portefeuille, si on en détient.",
+  "confiance": "faible",
+  "sources": [
+   "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/",
+   "https://longbridge.com/en/news/307871492",
+   "https://el7.ai/en/research/bitcoin-crash-four-days-dec-2026"
+  ]
  }
 }

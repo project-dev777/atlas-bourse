@@ -39,9 +39,11 @@ UNIVERSE = {
     "SK Hynix": "000660.KS",
     "Micron": "MU",
     "Marvell": "MRVL",
+    "Bitcoin": "BTC-USD",
 }
 
-ETFS = {"PAEEM.PA"}
+ETFS = {"PAEEM.PA", "BTC-USD"}         # sans comptes d'entreprise : pas de juste valeur fondamentale
+CRYPTO = {"BTC-USD"}
 BANKS = {"GLE.PA"}
 
 MACRO = {"sp500": "^GSPC", "stoxx50": "^STOXX50E", "vix": "^VIX", "us10y": "^TNX", "eurusd": "EURUSD=X"}
@@ -113,5 +115,5 @@ ISINS = {
     "DSY.PA": "FR0014003TT8", "SPIE.PA": "FR0012757854", "NEX.PA": "FR0000044448", "RO.SW": "CH0012032113",
     "RR.L": "GB00B63H8491", "KGH.WA": "PLKGHM000017", "1211.HK": "CNE100000296", "XPEV": "US98422D1054",
     "PLTR": "US69608A1088", "AAPL": "US0378331005", "TSLA": "US88160R1014", "000660.KS": "KR7000660001",
-    "MU": "US5951121038", "MRVL": "US5738741041",
+    "MU": "US5951121038", "MRVL": "US5738741041", "BTC-USD": "XF000BTC0017",
 }

@@ -109,6 +109,8 @@ def prices(tickers, fund, refresh=False):
                     pass
             if df.index.tz is not None:
                 df.index = df.index.tz_localize(None)
+            if tk.endswith(("-USD", "-EUR")):               # crypto : cotée 7 j/7 → jours ouvrés seulement, comme les actions
+                df = df[df.index.dayofweek < 5]
             cur = fund.get(tk, {}).get("info", {}).get("currency", "EUR")
             if cur == "GBp":
                 df[["Open", "High", "Low", "Close"]] /= 100; cur = "GBP"

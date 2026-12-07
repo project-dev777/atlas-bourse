@@ -61,6 +61,8 @@ def resolve_isin(isin, cache):
 def pea_status(isin, ticker, name, kind):
     """Éligibilité PEA indicative : siège UE/EEE pour une action ; ETF signalé 'PEA' dans son nom."""
     up = (name or "").upper()
+    if ticker and ticker.endswith(("-USD", "-EUR")):
+        return "non"                                    # crypto-actifs : jamais éligibles au PEA
     if kind == "ETF" or (isin and isin[:2] in ("IE", "LU") and "PEA" in up):
         return ("oui" if "PEA" in up else "à vérifier")
     country = isin[:2] if isin else next((c for s, c in EU_SUFFIX.items() if ticker and ticker.endswith(s)), "US" if ticker and "." not in ticker else None)

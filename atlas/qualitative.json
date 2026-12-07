@@ -258,5 +258,12 @@
   "moat_src": "Oncologie et diagnostic (n°1 mondial), pipeline et brevets, intégration pharma + diagnostic",
   "risks": "Expirations de brevets, échecs cliniques, pression sur les prix des médicaments aux États-Unis",
   "catalysts": "Obésité (rachat Carmot), lectures cliniques, diagnostic"
+ },
+ "BTC-USD": {
+  "moat": 5,
+  "position": "Premier crypto-actif mondial",
+  "moat_src": "Effet de réseau et liquidité inégalés, offre plafonnée à 21 millions, ETF au comptant aux États-Unis",
+  "risks": "Volatilité extrême (baisses de 70 à 80 % par le passé), régulation, absence de revenus et de valeur fondamentale mesurable, forte corrélation au sentiment sur les actifs risqués",
+  "catalysts": "Flux des ETF au comptant, politique de la Fed et liquidité mondiale, réserves d'État, cycle post-halving (avril 2024, prochain en 2028)"
  }
 }
